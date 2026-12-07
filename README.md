@@ -14,21 +14,35 @@ https://raw.githubusercontent.com/wongxingke/IPTV/main/GLOBAL_NEWS.m3u
 https://cdn.jsdelivr.net/gh/wongxingke/IPTV@main/GLOBAL_NEWS.m3u
 ```
 
+体育播放列表（完整版，含已验证与未验证候选线路）：
+
+```
+https://raw.githubusercontent.com/wongxingke/IPTV/main/GLOBAL_SPORTS.m3u
+```
+
+体育严格版（仅本次 HTTP 校验成功线路）：
+
+```
+https://raw.githubusercontent.com/wongxingke/IPTV/main/GLOBAL_SPORTS_VERIFIED_ONLY.m3u
+```
+
 在 Stash / VLC / TiviMate / IPTV Smarters 中添加为 M3U 播放列表即可。
 
 ## 自动化
 
 `.github/workflows/global-news.yml` 每日 03:20 UTC 重建，内容有变化时自动提交 `GLOBAL_NEWS.m3u`。
+`.github/workflows/global-sports.yml` 每日 03:35 UTC 重建，内容有变化时自动提交 `GLOBAL_SPORTS.m3u`。
 
 | 脚本 | 职责 |
 |---|---|
-| `build.py` | 媒体目录（ID / 国别 / 机构属性 / 匹配规则 / 语言映射）、身份匹配、去重、权威性排序 |
-| `verify.py` | 可达性探测（ok / gone / blocked / unclear） |
-| `quality.py` | 解析 HLS master 的 RESOLUTION / BANDWIDTH，必要时回退 ffprobe，得到真实分辨率与码率 |
-| `postprocess.py` | 展示口径：频道命名 + 线路排序 |
-| `pins.json` | 人工核验过的优先线路（目前仅 Bloomberg TV+ 4K） |
+| `scripts/global_news/build.py` | 新闻：媒体目录（ID / 国别 / 机构属性 / 匹配规则 / 语言映射）、身份匹配、去重、权威性排序 |
+| `scripts/global_news/verify.py` | 新闻：可达性探测（ok / gone / blocked / unclear） |
+| `scripts/global_news/quality.py` | 新闻：解析 HLS master 的 RESOLUTION / BANDWIDTH，必要时回退 ffprobe，得到真实分辨率与码率 |
+| `scripts/global_news/postprocess.py` | 新闻：展示口径（频道命名 + 线路排序） |
+| `scripts/global_news/pins.json` | 新闻：人工核验过的优先线路（目前仅 Bloomberg TV+ 4K） |
+| `scripts/global_sports/build_sports_playlist.py` | 体育：5 个公开订阅源下载、重点体育媒体匹配、频道规范化与去重、多语言线路整合、HTTP 校验、M3U/报告/审计输出 |
 
-手动触发：Actions → GLOBAL_NEWS 播放列表构建 → Run workflow。
+手动触发：Actions → 对应工作流 → Run workflow。
 
 ## 命名与排序
 
@@ -36,6 +50,13 @@ https://cdn.jsdelivr.net/gh/wongxingke/IPTV@main/GLOBAL_NEWS.m3u
 - **线路顺序**：先排能播的（未标记 > 限时 > 地区锁 > 确认失效），同组内按画质 4K → 1440p → 1080p → 720p → 576p → SD，
   同画质再按语言（英语优先）、再按码率从高到低。即线路 1 就是该频道当下最好的一路。
 - **频道顺序**：按媒体权威性，分为全球影响力 / 地区影响力 / 财经影响力三组。
+
+### 体育列表（GLOBAL_SPORTS）命名规则
+
+- **一个品牌 = 一个频道，全部区域版本合并**。例如 ESPN 美国 / 巴西 / 拉美 / 阿根廷 / 哥伦比亚 / 墨西哥全部合并为一个 `ESPN` 频道，所有线路整合在该频道名下；FOX Sports、TNT Sports、beIN SPORTS、Golf Channel、FUEL TV 等同理。
+- **频道名只保留干净台名**：不含括号 `()`、方括号 `[]`、竖线 `｜`，不带语言/来源/画质后缀，不带 `[未验证]` 标记。
+- 区域与语言信息保留在 `tvg-country` / `tvg-language` 属性和审计 CSV 中；确需区分的独立频道（如 ESPN2、ESPNU、ESPN Deportes、Sky Sports F1）按编号/专业内容保持独立。
+- 频道顺序按媒体权威性与国际影响力排序；频道内已验证线路优先，其次为未验证候选，英语线路最先。
 
 ## 4K 现状（2026-12 扫描）
 
@@ -52,7 +73,8 @@ https://cdn.jsdelivr.net/gh/wongxingke/IPTV@main/GLOBAL_NEWS.m3u
 
 ## 地址筛选
 
-- 仅保留 HLS；DASH（`.mpd`）不兼容 VLC/TiviMate，已剔除。
-- Pluto 的 IP 绑定令牌地址（`ipv4.pluto.tv`、`jwt=`）会过期，已剔除。
+- 仅保留 HLS；DASH（`.mpd`）不兼容 VLC/TiviMate，已剔除（新闻列表）。
+- Pluto 的 IP 绑定令牌地址（`ipv4.pluto.tv`、`jwt=`）会过期，已剔除（新闻列表）。
 - 竖屏流（高 > 宽）剔除，那是社交平台竖向直播。
 - 同一 URL 全局只出现一次。
+- 体育列表：失效线路（HTTP 400/404/410 等）自动剔除；403/429/超时等不确定线路保留为候选，构建状态存于 `GLOBAL_SPORTS_STATE.json`，明细见 `GLOBAL_SPORTS_REPORT.md`。

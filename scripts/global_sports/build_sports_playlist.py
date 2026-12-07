@@ -286,45 +286,45 @@ def rx(pattern: str) -> re.Pattern[str]:
 
 RULES: list[Rule] = [
     # North America: target networks and their numbered/professional feeds.
-    Rule(rx(r"^espn \(united states\)"), "ESPN (USA)", "综合体育", "ESPN", 100),
-    Rule(rx(r"^espn hd$"), "ESPN (USA)", "综合体育", "ESPN", 100),
-    Rule(rx(r"^espn 2 hd"), "ESPN2 (USA)", "综合体育", "ESPN", 101),
-    Rule(rx(r"^espn 2 latin america"), "ESPN2 (Latin America)", "综合体育", "ESPN", 102, "name_country"),
-    Rule(rx(r"^espn 3 latin america"), "ESPN3 (Latin America)", "综合体育", "ESPN", 103, "name_country"),
-    Rule(rx(r"^espn 3\b"), "ESPN3 (Brazil)", "综合体育", "ESPN", 103),
-    Rule(rx(r"^espn 4 latin america"), "ESPN4 (Latin America)", "综合体育", "ESPN", 104, "name_country"),
-    Rule(rx(r"^espn 4\b"), "ESPN4 (Brazil)", "综合体育", "ESPN", 104),
-    Rule(rx(r"^espn 5 latin america"), "ESPN5 (Latin America)", "综合体育", "ESPN", 105),
-    Rule(rx(r"^espn 6 latin america"), "ESPN6 (Latin America)", "综合体育", "ESPN", 106),
-    Rule(rx(r"^espn 7 latin america"), "ESPN7 (Latin America)", "综合体育", "ESPN", 107),
-    Rule(rx(r"^espn \(brazil\)"), "ESPN (Brazil)", "综合体育", "ESPN", 108),
-    Rule(rx(r"^espn latin america"), "ESPN (Latin America)", "综合体育", "ESPN", 109, "name_country"),
-    Rule(rx(r"^espn premium"), "ESPN Premium (Argentina)", "综合体育", "ESPN", 110),
-    Rule(rx(r"^espn deportes"), "ESPN Deportes (USA)", "综合体育", "ESPN", 111),
-    Rule(rx(r"^espnu"), "ESPNU (USA)", "综合体育", "ESPN", 112),
-    Rule(rx(r"^espn8"), "ESPN8: The Ocho (USA)", "综合体育", "ESPN", 113),
-    Rule(rx(r"^fox sports news"), "FOX Sports News (Australia)", "综合体育", "FOX Sports", 120),
-    Rule(rx(r"^fox sports 1"), "FS1 (USA)", "综合体育", "FOX Sports", 121),
-    Rule(rx(r"^fox sports 2"), "FS2 (USA)", "综合体育", "FOX Sports", 122),
+    Rule(rx(r"^espn \(united states\)"), "ESPN", "综合体育", "ESPN", 100),
+    Rule(rx(r"^espn hd$"), "ESPN", "综合体育", "ESPN", 100),
+    Rule(rx(r"^espn 2 hd"), "ESPN2", "综合体育", "ESPN", 101),
+    Rule(rx(r"^espn 2 latin america"), "ESPN2", "综合体育", "ESPN", 102, "name_country"),
+    Rule(rx(r"^espn 3 latin america"), "ESPN3", "综合体育", "ESPN", 103, "name_country"),
+    Rule(rx(r"^espn 3\b"), "ESPN3", "综合体育", "ESPN", 103),
+    Rule(rx(r"^espn 4 latin america"), "ESPN4", "综合体育", "ESPN", 104, "name_country"),
+    Rule(rx(r"^espn 4\b"), "ESPN4", "综合体育", "ESPN", 104),
+    Rule(rx(r"^espn 5 latin america"), "ESPN5", "综合体育", "ESPN", 105),
+    Rule(rx(r"^espn 6 latin america"), "ESPN6", "综合体育", "ESPN", 106),
+    Rule(rx(r"^espn 7 latin america"), "ESPN7", "综合体育", "ESPN", 107),
+    Rule(rx(r"^espn \(brazil\)"), "ESPN", "综合体育", "ESPN", 108),
+    Rule(rx(r"^espn latin america"), "ESPN", "综合体育", "ESPN", 109, "name_country"),
+    Rule(rx(r"^espn premium"), "ESPN Premium", "综合体育", "ESPN", 110),
+    Rule(rx(r"^espn deportes"), "ESPN Deportes", "综合体育", "ESPN", 111),
+    Rule(rx(r"^espnu"), "ESPNU", "综合体育", "ESPN", 112),
+    Rule(rx(r"^espn8"), "ESPN8: The Ocho", "综合体育", "ESPN", 113),
+    Rule(rx(r"^fox sports news"), "FOX Sports News", "综合体育", "FOX Sports", 120),
+    Rule(rx(r"^fox sports 1"), "FS1", "综合体育", "FOX Sports", 121),
+    Rule(rx(r"^fox sports 2"), "FS2", "综合体育", "FOX Sports", 122),
     Rule(rx(r"^fox sports"), "FOX Sports", "综合体育", "FOX Sports", 123, "name_country"),
-    Rule(rx(r"^nbc sports now"), "NBC Sports NOW (USA)", "综合体育", "NBC Sports", 130),
-    Rule(rx(r"^cbs sports golazo"), "CBS Sports Golazo Network (USA)", "足球", "CBS Sports", 131),
-    Rule(rx(r"^cbs sports hq"), "CBS Sports HQ (USA)", "综合体育", "CBS Sports", 132),
-    Rule(rx(r"^nba tv"), "NBA TV (USA)", "篮球", "NBA", 140),
-    Rule(rx(r"^the nba channel"), "The NBA Channel (USA)", "篮球", "NBA", 141),
-    Rule(rx(r"^nfl network"), "NFL Network (USA)", "橄榄球", "NFL", 150),
-    Rule(rx(r"^nfl channel"), "NFL Channel (USA)", "橄榄球", "NFL", 151),
-    Rule(rx(r"^mlb channel"), "MLB Channel (USA)", "棒球", "MLB", 160),
-    Rule(rx(r"^mlb$|^mlb \("), "MLB (USA)", "棒球", "MLB", 161),
-    Rule(rx(r"^nhl network"), "NHL Network (USA)", "冰球", "NHL", 170),
+    Rule(rx(r"^nbc sports now"), "NBC Sports NOW", "综合体育", "NBC Sports", 130),
+    Rule(rx(r"^cbs sports golazo"), "CBS Sports Golazo Network", "足球", "CBS Sports", 131),
+    Rule(rx(r"^cbs sports hq"), "CBS Sports HQ", "综合体育", "CBS Sports", 132),
+    Rule(rx(r"^nba tv"), "NBA TV", "篮球", "NBA", 140),
+    Rule(rx(r"^the nba channel"), "The NBA Channel", "篮球", "NBA", 141),
+    Rule(rx(r"^nfl network"), "NFL Network", "橄榄球", "NFL", 150),
+    Rule(rx(r"^nfl channel"), "NFL Channel", "橄榄球", "NFL", 151),
+    Rule(rx(r"^mlb channel"), "MLB Channel", "棒球", "MLB", 160),
+    Rule(rx(r"^mlb$|^mlb \("), "MLB", "棒球", "MLB", 161),
+    Rule(rx(r"^nhl network"), "NHL Network", "冰球", "NHL", 170),
     Rule(rx(r"^golf channel"), "Golf Channel", "高尔夫", "Golf Channel", 180, "name_country"),
     Rule(rx(r"^tennis channel \+2"), "Tennis Channel +2", "网球", "Tennis Channel", 190),
     Rule(rx(r"^tennis ?channel 2"), "Tennis Channel 2", "网球", "Tennis Channel", 191),
     Rule(rx(r"^tennis ?channel"), "Tennis Channel", "网球", "Tennis Channel", 192, "merge"),
     Rule(rx(r"^bein sports usa"), "beIN SPORTS USA", "综合体育", "beIN SPORTS", 200),
     Rule(rx(r"^bein sports xtra"), "beIN SPORTS XTRA", "综合体育", "beIN SPORTS", 201, "merge"),
-    Rule(rx(r"^bein sports 1 france"), "beIN SPORTS 1 (France)", "综合体育", "beIN SPORTS", 202),
-    Rule(rx(r"^bein sports 1 turk"), "beIN SPORTS 1 (Türkiye)", "综合体育", "beIN SPORTS", 203),
+    Rule(rx(r"^bein sports 1 france"), "beIN SPORTS 1", "综合体育", "beIN SPORTS", 202),
+    Rule(rx(r"^bein sports 1 turk"), "beIN SPORTS 1", "综合体育", "beIN SPORTS", 203),
 
     # Europe.
     Rule(rx(r"^sky sports f1"), "Sky Sports F1", "赛车", "Sky Sports", 220),
@@ -351,9 +351,9 @@ RULES: list[Rule] = [
     Rule(rx(r"^eurosport \("), "Eurosport", "综合体育", "Eurosport", 255, "name_country"),
     Rule(rx(r"^canal\+ sport"), "Canal+ Sport", "综合体育", "Canal+ Sport", 260, "canal"),
     Rule(rx(r"^canal\+ golf"), "Canal+ Golf", "高尔夫", "Canal+", 261),
-    Rule(rx(r"^sport1 \(germany\)"), "Sport1 (Germany)", "综合体育", "Sport1", 270),
-    Rule(rx(r"^sport1 \(czech"), "Sport1 (Czech Republic)", "综合体育", "Sport1", 271),
-    Rule(rx(r"^movistar deportes"), "Movistar Deportes (Spain)", "综合体育", "Movistar", 280),
+    Rule(rx(r"^sport1 \(germany\)"), "Sport1", "综合体育", "Sport1", 270),
+    Rule(rx(r"^sport1 \(czech"), "Sport1", "综合体育", "Sport1", 271),
+    Rule(rx(r"^movistar deportes"), "Movistar Deportes", "综合体育", "Movistar", 280),
     Rule(rx(r"^dazn 1"), "DAZN 1", "综合体育", "DAZN", 290, "merge"),
     Rule(rx(r"^dazn 2"), "DAZN 2", "综合体育", "DAZN", 291, "merge"),
     Rule(rx(r"^dazn f1"), "DAZN F1", "赛车", "DAZN", 292),
@@ -366,8 +366,8 @@ RULES: list[Rule] = [
     Rule(rx(r"^dazn tv"), "DAZN TV", "综合体育", "DAZN", 299),
 
     # Middle East and Africa.
-    Rule(rx(r"^on sports\+"), "ON Sport+ (Egypt)", "综合体育", "ON Sport", 320),
-    Rule(rx(r"^on sports"), "ON Sport (Egypt)", "综合体育", "ON Sport", 321),
+    Rule(rx(r"^on sports\+"), "ON Sport+", "综合体育", "ON Sport", 320),
+    Rule(rx(r"^on sports"), "ON Sport", "综合体育", "ON Sport", 321),
 
     # Asia and Oceania.
     Rule(rx(r"^cctv-5\+"), "CCTV-5+", "综合体育", "CCTV", 340),
@@ -379,20 +379,20 @@ RULES: list[Rule] = [
     Rule(rx(r"^star sports khel"), "Star Sports Khel", "板球", "Star Sports", 351),
     Rule(rx(r"^astro tak"), "Astro Tak", "综合体育", "Astro", 352),
     Rule(rx(r"^willow"), "Willow", "板球", "Willow", 360, "merge"),
-    Rule(rx(r"^dd sports"), "DD Sports (India)", "综合体育", "DD Sports", 361, "merge"),
+    Rule(rx(r"^dd sports"), "DD Sports", "综合体育", "DD Sports", 361, "merge"),
     Rule(rx(r"^ten sports pakistan"), "Ten Sports Pakistan", "板球", "Ten Sports", 362),
 
     # South America.
     Rule(rx(r"^sportv"), "SporTV", "综合体育", "SporTV", 380, "sportv"),
     Rule(rx(r"^tyc sports usa"), "TyC Sports USA", "综合体育", "TyC Sports", 381),
-    Rule(rx(r"^tyc sports"), "TyC Sports (Argentina)", "综合体育", "TyC Sports", 382),
-    Rule(rx(r"^tnt sports premium argentina"), "TNT Sports Premium (Argentina)", "综合体育", "TNT Sports", 383),
-    Rule(rx(r"^tnt sports \(argentina\)"), "TNT Sports (Argentina)", "综合体育", "TNT Sports", 384, "merge"),
-    Rule(rx(r"^tnt sports premium hd"), "TNT Sports Premium (Chile)", "综合体育", "TNT Sports", 385),
-    Rule(rx(r"^tnt sports \(chile\)"), "TNT Sports (Chile)", "综合体育", "TNT Sports", 386, "merge"),
-    Rule(rx(r"^win\+"), "Win+ (Colombia)", "足球", "Win Sports", 390),
-    Rule(rx(r"^win sports"), "Win Sports (Colombia)", "足球", "Win Sports", 391),
-    Rule(rx(r"^claro sports"), "Claro Sports (Mexico)", "综合体育", "Claro Sports", 392, "merge"),
+    Rule(rx(r"^tyc sports"), "TyC Sports", "综合体育", "TyC Sports", 382),
+    Rule(rx(r"^tnt sports premium argentina"), "TNT Sports Premium", "综合体育", "TNT Sports", 383),
+    Rule(rx(r"^tnt sports \(argentina\)"), "TNT Sports", "综合体育", "TNT Sports", 384, "merge"),
+    Rule(rx(r"^tnt sports premium hd"), "TNT Sports Premium", "综合体育", "TNT Sports", 385),
+    Rule(rx(r"^tnt sports \(chile\)"), "TNT Sports", "综合体育", "TNT Sports", 386, "merge"),
+    Rule(rx(r"^win\+"), "Win+", "足球", "Win Sports", 390),
+    Rule(rx(r"^win sports"), "Win Sports", "足球", "Win Sports", 391),
+    Rule(rx(r"^claro sports"), "Claro Sports", "综合体育", "Claro Sports", 392, "merge"),
 
     # Supplementary global sports properties and event/genre channels.
     Rule(rx(r"^fifa\+"), "FIFA+", "足球", "FIFA", 420, "merge"),
@@ -461,46 +461,40 @@ RULES: list[Rule] = [
 
 # Explicit authority order. The first matching pattern wins; lower number ranks higher.
 CHANNEL_PRIORITY_RULES: list[tuple[str, int]] = [
-    (r"^ESPN \(USA\)$", 100),
-    (r"^ESPN2 \(USA\)$", 101),
-    (r"^ESPNU \(USA\)$", 102),
-    (r"^ESPN Deportes", 103),
-    (r"^ESPN \(Brazil\)$", 104),
-    (r"^ESPN \(Latin America\)$", 105),
-    (r"^ESPN \((Argentina|Colombia|Mexico)\)$", 106),
-    (r"^ESPN2 ", 109),
-    (r"^ESPN3 ", 112),
-    (r"^ESPN4 ", 115),
-    (r"^ESPN5 ", 116),
-    (r"^ESPN6 ", 117),
-    (r"^ESPN7 ", 118),
-    (r"^ESPN Premium", 121),
+    (r"^ESPN$", 100),
+    (r"^ESPN2$", 101),
+    (r"^ESPNU$", 102),
+    (r"^ESPN Deportes$", 103),
+    (r"^ESPN Premium$", 104),
+    (r"^ESPN3$", 106),
+    (r"^ESPN4$", 107),
+    (r"^ESPN5$", 108),
+    (r"^ESPN6$", 109),
+    (r"^ESPN7$", 110),
     (r"^ESPN8", 122),
-    (r"^FOX Sports \(USA\)$", 130),
-    (r"^FS1 ", 131),
-    (r"^FS2 ", 132),
-    (r"^FOX Sports News", 133),
-    (r"^FOX Sports \(Argentina\)", 134),
-    (r"^NBC Sports NOW", 140),
-    (r"^CBS Sports HQ", 150),
+    (r"^FOX Sports$", 130),
+    (r"^FS1$", 131),
+    (r"^FS2$", 132),
+    (r"^FOX Sports News$", 133),
+    (r"^NBC Sports NOW$", 140),
+    (r"^CBS Sports HQ$", 150),
     (r"^CBS Sports Golazo", 151),
-    (r"^NBA TV", 160),
-    (r"^The NBA Channel", 161),
-    (r"^NFL Network", 170),
-    (r"^NFL Channel", 171),
-    (r"^MLB Channel", 180),
-    (r"^MLB \(", 181),
-    (r"^NHL Network", 190),
-    (r"^Golf Channel \(USA\)", 200),
-    (r"^Golf Channel", 201),
+    (r"^NBA TV$", 160),
+    (r"^The NBA Channel$", 161),
+    (r"^NFL Network$", 170),
+    (r"^NFL Channel$", 171),
+    (r"^MLB Channel$", 180),
+    (r"^MLB$", 181),
+    (r"^NHL Network$", 190),
+    (r"^Golf Channel$", 200),
     (r"^Tennis Channel$", 210),
     (r"^Tennis Channel 2$", 211),
     (r"^Tennis Channel \+2$", 212),
     (r"^beIN SPORTS USA$", 220),
-    (r"^beIN SPORTS 1", 221),
+    (r"^beIN SPORTS 1$", 221),
     (r"^beIN SPORTS XTRA$", 223),
     (r"^Sky Sports 1$", 230),
-    (r"^Sky Sports News", 231),
+    (r"^Sky Sports News$", 231),
     (r"^Sky Sports F1$", 232),
     (r"^Sky Sports Football$", 233),
     (r"^Sky Sports Cricket$", 234),
@@ -508,19 +502,18 @@ CHANNEL_PRIORITY_RULES: list[tuple[str, int]] = [
     (r"^Sky Sports Classics$", 236),
     (r"^Sky Sports Stories$", 237),
     (r"^Sky Sports NFL$", 238),
-    (r"^TNT Sports \(UK\)$", 240),
-    (r"^TNT Sports", 241),
-    (r"^Eurosport$|^Eurosport \(", 250),
+    (r"^TNT Sports$", 240),
+    (r"^TNT Sports Premium$", 241),
+    (r"^Eurosport$", 250),
     (r"^Eurosport 1$", 251),
     (r"^Eurosport 2$", 252),
     (r"^Eurosport 3$", 253),
     (r"^Eurosport 4$", 254),
     (r"^Eurosport 4K$", 255),
     (r"^Canal\+ Sport", 260),
-    (r"^Canal\+ Golf", 261),
-    (r"^Sport1 \(Germany\)", 270),
-    (r"^Sport1", 271),
-    (r"^Movistar Deportes", 280),
+    (r"^Canal\+ Golf$", 261),
+    (r"^Sport1$", 270),
+    (r"^Movistar Deportes$", 280),
     (r"^DAZN 1$", 290),
     (r"^DAZN 2$", 291),
     (r"^DAZN TV$", 292),
@@ -529,7 +522,7 @@ CHANNEL_PRIORITY_RULES: list[tuple[str, int]] = [
     (r"^DAZN Ringside$", 295),
     (r"^DAZN", 296),
     (r"^ON Sport$", 320),
-    (r"^ON Sport\+", 321),
+    (r"^ON Sport\+$", 321),
     (r"^CCTV-5$", 340),
     (r"^CCTV-5\+$", 341),
     (r"^CCTV-16$", 342),
@@ -538,50 +531,47 @@ CHANNEL_PRIORITY_RULES: list[tuple[str, int]] = [
     (r"^Star Sports", 351),
     (r"^Willow$", 360),
     (r"^SporTV", 380),
-    (r"^TyC Sports", 381),
-    (r"^TNT Sports \(Argentina\)$", 382),
-    (r"^TNT Sports \(Chile\)$", 383),
-    (r"^TNT Sports Premium", 384),
-    (r"^Win Sports", 390),
-    (r"^Win\+", 391),
-    (r"^Claro Sports", 392),
+    (r"^TyC Sports$", 381),
+    (r"^Win Sports$", 390),
+    (r"^Win\+$", 391),
+    (r"^Claro Sports$", 392),
 ]
 
-TARGETS = [    ("North America", "ESPN", r"^ESPN \(USA\)$"),
-    ("North America", "ESPN2", r"^ESPN2 \(USA\)$"),
+TARGETS = [
+    ("North America", "ESPN", r"^ESPN$"),
+    ("North America", "ESPN2", r"^ESPN2$"),
     ("North America", "ESPNews", r"^ESPNews"),
-    ("North America", "ESPNU", r"^ESPNU"),
-    ("North America", "ESPN Deportes", r"^ESPN Deportes"),
-    ("North America", "FOX Sports", r"^FOX Sports \(USA\)$"),
-    ("North America", "FS1", r"^FS1"),
-    ("North America", "FS2", r"^FS2"),
+    ("North America", "ESPNU", r"^ESPNU$"),
+    ("North America", "ESPN Deportes", r"^ESPN Deportes$"),
+    ("North America", "FOX Sports", r"^FOX Sports$"),
+    ("North America", "FS1", r"^FS1$"),
+    ("North America", "FS2", r"^FS2$"),
     ("North America", "NBC Sports", r"^NBC Sports"),
     ("North America", "CBS Sports Network", r"^CBS Sports Network"),
-    ("North America", "TNT Sports", r"^TNT Sports \(USA\)$"),
-    ("North America", "NBA TV", r"^NBA TV"),
-    ("North America", "NFL Network", r"^NFL Network"),
-    ("North America", "MLB Network", r"^MLB Network"),
-    ("North America", "NHL Network", r"^NHL Network"),
-    ("North America", "Golf Channel", r"^Golf Channel"),
+    ("North America", "NBA TV", r"^NBA TV$"),
+    ("North America", "NFL Network", r"^NFL Network$"),
+    ("North America", "MLB Network", r"^MLB Network$"),
+    ("North America", "NHL Network", r"^NHL Network$"),
+    ("North America", "Golf Channel", r"^Golf Channel$"),
     ("North America", "Tennis Channel", r"^Tennis Channel$"),
     ("North America", "beIN SPORTS USA", r"^beIN SPORTS USA$"),
-    ("Europe", "Sky Sports", r"^Sky Sports [12]$"),
-    ("Europe", "Sky Sports News", r"^Sky Sports News"),
+    ("Europe", "Sky Sports", r"^Sky Sports$"),
+    ("Europe", "Sky Sports News", r"^Sky Sports News$"),
     ("Europe", "Sky Sports F1", r"^Sky Sports F1$"),
     ("Europe", "Sky Sports Football", r"^Sky Sports Football$"),
     ("Europe", "Sky Sports Cricket", r"^Sky Sports Cricket$"),
-    ("Europe", "TNT Sports UK", r"^TNT Sports \(UK\)$"),
-    ("Europe", "Eurosport", r"^Eurosport(?: \(|$)"),
+    ("Europe", "TNT Sports", r"^TNT Sports$"),
+    ("Europe", "Eurosport", r"^Eurosport$"),
     ("Europe", "Eurosport 1", r"^Eurosport 1$"),
     ("Europe", "Eurosport 2", r"^Eurosport 2$"),
-    ("Europe", "Canal+ Sport", r"^Canal\+ Sport(?: \(|$)"),
-    ("Europe", "Sport1", r"^Sport1"),
+    ("Europe", "Canal+ Sport", r"^Canal\+ Sport"),
+    ("Europe", "Sport1", r"^Sport1$"),
     ("Europe", "ServusTV", r"^ServusTV"),
     ("Europe", "Ziggo Sport", r"^Ziggo Sport"),
     ("Europe", "Viaplay Sport", r"^Viaplay Sport"),
-    ("Europe", "Movistar Deportes", r"^Movistar Deportes"),
-    ("Europe", "DAZN", r"^DAZN(?: |$)"),
-    ("Middle East & Africa", "beIN SPORTS", r"^beIN SPORTS 1"),
+    ("Europe", "Movistar Deportes", r"^Movistar Deportes$"),
+    ("Europe", "DAZN", r"^DAZN"),
+    ("Middle East & Africa", "beIN SPORTS", r"^beIN SPORTS 1$"),
     ("Middle East & Africa", "beIN SPORTS XTRA", r"^beIN SPORTS XTRA$"),
     ("Middle East & Africa", "SuperSport", r"^SuperSport"),
     ("Middle East & Africa", "Abu Dhabi Sports", r"^Abu Dhabi Sports"),
@@ -604,17 +594,13 @@ TARGETS = [    ("North America", "ESPN", r"^ESPN \(USA\)$"),
     ("Asia & Oceania", "Sony Sports Network", r"^Sony Sports"),
     ("Asia & Oceania", "Willow", r"^Willow$"),
     ("Asia & Oceania", "Astro SuperSport", r"^Astro SuperSport"),
-    ("Asia & Oceania", "Fox Sports Australia", r"^FOX Sports \(Australia\)$"),
-    ("Asia & Oceania", "Sky Sport New Zealand", r"^Sky Sport New Zealand"),
+    ("Asia & Oceania", "Sky Sport", r"^Sky Sport$"),
     ("Asia & Oceania", "beIN SPORTS Asia", r"^beIN SPORTS Asia"),
-    ("South America", "ESPN Brasil", r"^ESPN \(Brazil\)$"),
     ("South America", "SporTV", r"^SporTV"),
-    ("South America", "Premiere", r"^Premiere(?: \(|$)"),
-    ("South America", "TyC Sports", r"^TyC Sports"),
-    ("South America", "TNT Sports Argentina", r"^TNT Sports(?: Premium)? \(Argentina\)$"),
-    ("South America", "TNT Sports Chile", r"^TNT Sports(?: Premium)? \(Chile\)$"),
-    ("South America", "Win Sports", r"^Win(?: Sports|\+)"),
-    ("South America", "Claro Sports", r"^Claro Sports"),
+    ("South America", "Premiere", r"^Premiere"),
+    ("South America", "TyC Sports", r"^TyC Sports$"),
+    ("South America", "Win Sports", r"^Win Sports$"),
+    ("South America", "Claro Sports", r"^Claro Sports$"),
     ("South America", "GolTV", r"^GolTV"),
 ]
 
@@ -820,34 +806,22 @@ def infer_language(entry: Entry, country: str) -> tuple[str, str]:
 
 
 def canonical_for(rule: Rule, entry: Entry, country: str) -> str:
-    if rule.region == "fixed":
+    # Region/language never becomes part of the channel name: one brand = one
+    # channel, and regional feeds are merged as lines under the same name.
+    if rule.region in {"fixed", "merge", "country", "name_country"}:
         return rule.canonical
-    if rule.region == "merge":
-        return rule.canonical
-    if rule.region == "country":
-        return f"{rule.canonical} ({country})" if country else rule.canonical
-    if rule.region == "name_country":
-        region = extract_named_region(entry.name) or country
-        if not region:
-            return rule.canonical
-        if "(Latin America)" in rule.canonical and region != "Latin America":
-            rule_base = rule.canonical.replace(" (Latin America)", "")
-            return f"{rule_base} ({region})"
-        if "(Latin America)" in rule.canonical and region == "Latin America":
-            return rule.canonical
-        return f"{rule.canonical} ({region})"
     if rule.region == "canal":
         m = re.search(r"canal\+ sport\s*(\d+)", entry.name, re.I)
         suffix = f" {m.group(1)}" if m else ""
-        return f"{rule.canonical}{suffix} (Slovakia)"
+        return f"{rule.canonical}{suffix}"
     if rule.region == "sportv":
         m = re.search(r"sportv\s*(\d+)", entry.name, re.I)
         suffix = f" {m.group(1)}" if m else ""
-        return f"{rule.canonical}{suffix} (Brazil)"
+        return f"{rule.canonical}{suffix}"
     if rule.region == "sporttv":
         m = re.search(r"sport tv\s*(\d+)", entry.name, re.I)
         suffix = f" {m.group(1)}" if m else ""
-        return f"{rule.canonical}{suffix} (Portugal)"
+        return f"{rule.canonical}{suffix}"
     if rule.region == "setanta":
         m = re.search(r"setanta sports\s*(\d+)", entry.name, re.I)
         suffix = f" {m.group(1)}" if m else ""
@@ -1011,16 +985,10 @@ def safe_attr(value: str) -> str:
 
 
 def display_line_name(entry: Entry) -> str:
-    parts = [entry.canonical, entry.language]
-    if entry.country and entry.country not in entry.canonical:
-        parts.append(entry.country)
-    parts.append(entry.source_label)
-    if entry.quality:
-        parts.append(entry.quality)
-    name = " | ".join(parts)
-    if entry.status == "unverified":
-        name += " | [未验证]"
-    return name
+    # One brand = one display name. All lines of a channel share the clean
+    # brand name so players merge them as multiple lines of the same channel.
+    # Region/language/quality/status stay in tvg-* attributes and the audit CSV.
+    return entry.canonical
 
 
 def write_m3u(channels: dict[str, list[Entry]], generated: str) -> None:
@@ -1272,10 +1240,11 @@ def write_report(
         "## 重要说明",
         "",
         "- 最终 M3U 保留已验证与未验证候选线路，剔除本次确认失效（HTTP 400/404/410 等）的线路。",
-        "- 未验证线路在频道名称中标注 `[未验证]`；HTTP 403/401/429、5xx、超时、DNS/连接失败或响应无法确认直播内容的候选线路均归入此状态，详见审计 CSV。",
+        "- 未验证线路不单独标注；频道名称只保留干净的台名，验证状态与明细见审计 CSV 与本报告。",
         "- 已验证线路是本次 HTTP 校验成功且响应可识别为 HLS/视频直播的线路；未验证线路可能受地区、网络、播放器 User-Agent、TLS/HTTP 指纹或版权限制影响。",
-        "- 同一频道保留多条线路；已验证线路优先，其次为未验证候选线路；英语线路优先，其余语言按固定语言优先级排列。",
-        "- 不同编号、不同专业内容或不同区域版权馈送保持独立频道；同频道语言/区域线路在频道内标注。",
+        "- 同一品牌 = 一个频道：所有区域版本（如 ESPN 美国/巴西/拉美）合并为一个频道，全部线路整合在该频道名下；频道名不含括号、方括号、竖线。",
+        "- 已验证线路优先，其次为未验证候选线路；英语线路优先，其余语言按固定语言优先级排列。",
+        "- 不同编号或不同专业内容的频道（ESPN2、ESPNU、Sky Sports F1 等）保持独立频道。",
         "- 重点媒体覆盖状态分三类：已验证覆盖、仅候选未验证、未找到候选资源；未编造任何频道或地址。",
         "",
     ])
