@@ -40,6 +40,7 @@ https://raw.githubusercontent.com/wongxingke/IPTV/main/GLOBAL_SPORTS_VERIFIED_ON
 | `scripts/global_news/quality.py` | 新闻：解析 HLS master 的 RESOLUTION / BANDWIDTH，必要时回退 ffprobe，得到真实分辨率与码率 |
 | `scripts/global_news/postprocess.py` | 新闻：展示口径（频道命名 + 线路排序） |
 | `scripts/global_news/pins.json` | 新闻：人工核验过的优先线路（目前仅 Bloomberg TV+ 4K） |
+| `scripts/global_news/extra.m3u` | 新闻：人工核验的固定线路源（官方只给 DASH 的频道，如蒙古 MNB World / MNB） |
 | `scripts/global_sports/build_sports_playlist.py` | 体育：5 个公开订阅源下载、重点体育媒体匹配、频道规范化与去重、多语言线路整合、HTTP 校验、M3U/报告/审计输出 |
 
 手动触发：Actions → 对应工作流 → Run workflow。
@@ -50,6 +51,15 @@ https://raw.githubusercontent.com/wongxingke/IPTV/main/GLOBAL_SPORTS_VERIFIED_ON
 - **线路顺序**：先排能播的（未标记 > 限时 > 地区锁 > 确认失效），同组内按画质 4K → 1440p → 1080p → 720p → 576p → SD，
   同画质再按语言（英语优先）、再按码率从高到低。即线路 1 就是该频道当下最好的一路。
 - **频道顺序**：按媒体权威性，分为全球影响力 / 地区影响力 / 财经影响力三组。
+
+### 亚太覆盖（地区影响力）
+
+- 中国内地：CCTV-13 News；中国香港：Phoenix InfoNews、RTHK TV 31 / 35、HOY Infotainment；中国澳门：TDM Information；
+  中国台湾：TVBS News、SET News、TTV News、CTS News、EBC News、FTV。
+- 东北亚：Arirang TV、YTN、TV Chosun、Channel A、KTV（韩国）；MNB World、MNB（蒙古）；NHK World-Japan、NHK General TV（日本）。
+- 东南亚：CNA、Channel 5、Channel 8（新加坡）；Nation TV、Top News、News1、Thai PBS、Thairath TV、TNN 16、JKN 18、MCOT HD、NBT 2 HD、Channel 7（泰国）；
+  Berita RTM（马来西亚）；Metro TV、Kompas TV、CNN Indonesia、BeritaSatu、TV One（印尼）；Abante TV、SMNI（菲律宾）。
+- 南亚：DD News、NDTV 24x7、Times Now、India Today、News18 India、ABP News、Aaj Tak、Mirror Now、Asianet News、India TV、Zee News、Republic TV、News Nation、NDTV India（印度）；WION。
 
 ### 体育列表（GLOBAL_SPORTS）命名规则
 
