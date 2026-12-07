@@ -55,5 +55,13 @@ jobs:
             echo "播放列表无变化，跳过提交。"
           else
             git commit -m "chore(global-sports): refresh GLOBAL_SPORTS.m3u (scheduled build)"
-            git push
+            for i in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                echo "push ok (attempt $i)"
+                exit 0
+              fi
+              echo "push attempt $i failed, retrying..."
+              sleep 15
+            done
+            exit 1
           fi
