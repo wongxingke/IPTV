@@ -93,7 +93,9 @@ OFFICIAL = [r'akamaized\.net', r'\.cgtn\.com', r'medya\.trt\.com\.tr', r'getaj\.
             r'telesur', r'cgtn', r'euronews', r'nhk', r'cbc\.ca', r'globalnews',
             r'rthk', r'hoy\.tv', r'medcom\.id', r'thaimomo', r'topnews\.co\.th',
             r'antenaplay', r'ciner-live', r'thaimomo', r'gbnews', r'amagi\.tv',
-            r'thebrowser', r'reuters']
+            r'thebrowser', r'reuters', r'live\.mnb\.mn', r'ktv\.go\.kr',
+            r'tdm\.com\.mo', r'rthktv', r'tvchosun', r'v2h-cdn', r'iiptvcdn',
+            r'now3\.amagi', r'qd\.je']
 
 def res_of(name):
     m = re.search(r'\((\d{3,4})p\)', name)
@@ -271,6 +273,18 @@ add('Arirang.kr', 'Arirang TV', 'R', 'South Korea', 'Public international broadc
     r'^Arirang', None, None, 'English')
 add('YTN.kr', 'YTN', 'R', 'South Korea', 'Commercial (news-only network)',
     r'^YTN$|^YTN \(', None, None, 'Korean')
+add('TVChosun.kr', 'TV Chosun', 'R', 'South Korea', 'Commercial (Chosun Media)',
+    r'^TV Chosun \(', None, None, 'Korean')
+add('ChannelA.kr', 'Channel A', 'R', 'South Korea', 'Commercial (Dong-A Ilbo)',
+    r'^Channel A($| \[)', None, None, 'Korean')
+add('KTV.kr', 'KTV', 'R', 'South Korea', 'State (Korea Policy Broadcasting)',
+    r'^KTV \(South Korea\)', None, None, 'Korean')
+add('MNBWorld.mn', 'MNB World', 'R', 'Mongolia', 'Public broadcaster (MNB)',
+    r'^MNB World')
+add('MNB.mn', 'MNB', 'R', 'Mongolia', 'Public broadcaster (MNB)',
+    r'^MNB$|^MNB \(', r'World|Sport', None, 'Mongolian')
+add('NHKGen.jp', 'NHK General TV', 'R', 'Japan', 'Public broadcaster (NHK)',
+    r'^NHK General TV', None, None, 'Japanese')
 add('ABCNewsAU.au', 'ABC News (Australia)', 'R', 'Australia', 'Public broadcaster (ABC)',
     r'^ABC News \(Australia\)|^ABC News \(720p\)', uinclude=r'abc-news-dmd')
 add('SkyNewsAU.au', 'Sky News Australia', 'R', 'Australia', 'Commercial (News Corp)',
@@ -334,10 +348,16 @@ add('CTSNews.tw', 'CTS News', 'R', 'Taiwan, China', 'Public-ish (Taiwan Broadcas
     r'^CTS News', None, None, 'Chinese')
 add('EBCNews.tw', 'EBC News', 'R', 'Taiwan, China', 'Commercial (EBC)',
     r'^EBC News', None, None, 'Chinese')
+add('FTV.tw', 'FTV', 'R', 'Taiwan, China', 'Commercial (Formosa TV)',
+    r'^FTV (\(Taiwan\)|Taiwan)', r'FTV One', None, 'Chinese')
+add('RTHK31.hk', 'RTHK TV 31', 'R', 'Hong Kong, China', 'Public broadcaster (RTHK)',
+    r'^RTHK TV 31', None, None, 'Chinese')
 add('RTHK35.hk', 'RTHK TV 35', 'R', 'Hong Kong, China', 'Public broadcaster (RTHK)',
     r'^RTHK TV 35', None, None, 'Chinese')
 add('HOYInfo.hk', 'HOY Infotainment', 'R', 'Hong Kong, China', 'Commercial (i-CABLE/HOY)',
     r'^HOY Infotainment', None, None, 'Chinese')
+add('TDMInfo.mo', 'TDM Information', 'R', 'Macao, China', 'Public broadcaster (TDM)',
+    r'^TDM Information', None, None, 'Chinese')
 add('MetroTV.id', 'Metro TV', 'R', 'Indonesia', 'Commercial (Media Group)',
     r'^Metro TV \(Indonesia\)', None, None, 'Indonesian')
 add('KompasTV.id', 'Kompas TV', 'R', 'Indonesia', 'Commercial (Kompas Gramedia)',
@@ -356,8 +376,28 @@ add('News1.th', 'News1', 'R', 'Thailand', 'Commercial',
     r'^News1 \(', r'News12|News18|News9', None, 'Thai')
 add('ThaiPBS.th', 'Thai PBS', 'R', 'Thailand', 'Public broadcaster (Thai PBS)',
     r'^Thai PBS', None, None, 'Thai')
+add('Thairath.th', 'Thairath TV', 'R', 'Thailand', 'Commercial (Thairath Group)',
+    r'^Thairath TV', None, None, 'Thai')
+add('TNN16.th', 'TNN 16', 'R', 'Thailand', 'Commercial (Thai News Network)',
+    r'^TNN ?16', None, None, 'Thai')
+add('JKN18.th', 'JKN 18', 'R', 'Thailand', 'Commercial (JKN Global)',
+    r'^JKN ?18', None, None, 'Thai')
+add('MCOTHD.th', 'MCOT HD', 'R', 'Thailand', 'State-owned (MCOT)',
+    r'^MCOT HD', None, None, 'Thai')
+add('NBT2.th', 'NBT 2 HD', 'R', 'Thailand', 'State (National Broadcasting Services)',
+    r'^NBT ?2 HD', None, None, 'Thai')
+add('CH7.th', 'Channel 7', 'R', 'Thailand', 'Commercial (Channel 7)',
+    r'^Channel 7 \(Thailand\)', None, None, 'Thai')
 add('BeritaRTM.my', 'Berita RTM', 'R', 'Malaysia', 'Public broadcaster (RTM)',
     r'^Berita RTM', None, None, 'Malay')
+add('Channel5.sg', 'Channel 5', 'R', 'Singapore', 'State-owned (Mediacorp)',
+    r'^Channel 5 \(Singapore\)')
+add('Channel8.sg', 'Channel 8', 'R', 'Singapore', 'State-owned (Mediacorp)',
+    r'^Channel 8 \(Singapore\)', None, None, 'Chinese')
+add('Abante.ph', 'Abante TV', 'R', 'Philippines', 'Commercial (Abante)',
+    r'^Abante TV', None, None, 'Filipino')
+add('SMNI.ph', 'SMNI', 'R', 'Philippines', 'Commercial (SMNI)',
+    r'^SMNI', None, None, 'Filipino')
 add('Milenio.mx', 'Milenio Televisión', 'R', 'Mexico', 'Commercial (Grupo Milenio)',
     r'^Milenio Tel', None, None, 'Spanish')
 add('Canal26.ar', 'Canal 26', 'R', 'Argentina', 'Commercial',
@@ -380,6 +420,7 @@ add('Silverbird.ng', 'Silverbird News 24', 'R', 'Nigeria', 'Commercial',
     r'^Silverbird News', None, None, 'English')
 add('AlGhadTV.eg', 'Al Ghad TV', 'R', 'Egypt', 'Commercial',
     r'^Al Ghad TV', None, None, 'Arabic')
+
 add('2M.ma', '2M', 'R', 'Morocco', 'Public broadcaster (2M)',
     r'^2M$', None, None, 'Arabic')
 add('Medi1TV.ma', 'Medi1TV', 'R', 'Morocco', 'Commercial',
@@ -465,11 +506,13 @@ def build(entries, verify=None):
             channels.append(dict(media, lines=[]))
             continue
         cands.sort(key=lambda t: score(t[0], t[1]))
+        # choose primary logo: first candidate that has one
         logo = ''
         for e, _ in cands:
             if e['attrs'].get('tvg-logo'):
                 logo = e['attrs']['tvg-logo']
                 break
+        # group by language
         groups = OrderedDict()
         for e, _ in cands:
             lab = classify(e['name'], media['vmap'], media['default_lang'])
@@ -520,6 +563,7 @@ def main():
         verify = json.load(open(VERIFY))
     chs = build(entries, verify)
     open(OUT, 'w', encoding='utf-8').write(m3u(chs))
+    # stats + report data
     stats = {'channels': 0, 'lines': 0, 'by_cat': {}, 'no_lines': [], 'unverified': 0}
     for ch in chs:
         if ch['lines']:
