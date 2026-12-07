@@ -2,31 +2,37 @@
 # -*- coding: utf-8 -*-
 """GLOBAL_NEWS.m3u 展示层整理。
 
-分工：build.py 决定「收录哪些媒体、哪些地址」，本脚本只决定「怎么显示」。
-不删任何线路，不改任何 URL。
+分工：
+  build.py      决定收录哪些媒体、哪些地址（媒体身份、去重、权威排序）
+  quality.py    测量每条线路真实分辨率与码率
+  本脚本        决定显示名 + 线路顺序；不改 URL、不删频道
 
-1. 频道名 = tvg-name，去掉语言后缀和状态方括号。
-   同一媒体的全部语言线路、全部备用地址名称完全相同 —— 观众眼里只有一个频道。
-2. 线路顺序：先按语言优先级（English 最先），同语言内可播的排前面、有问题的排后面。
-3. 频道之间先后保持生成器给出的权威性顺序。
+规则：
+1. 频道名 = tvg-name，无语言后缀、无状态方括号；一个媒体在播放器里只有一个名字。
+2. 线路顺序：4K → 1440p → 1080p → 720p → 576p → SD → 无法测量；
+   同档再按语言（英语优先）、再按码率从高到低。
+3. 竖屏流（高 > 宽）剔除，那是社交平台竖向直播，不是电视信号。
+4. pins.json 可给指定频道插入人工核验过的优先线路（放在最前）。
 
-用法：python3 postprocess.py    （原地重写 GLOBAL_NEWS.m3u）
+用法：python3 postprocess.py
 """
+import json
 import os
 import re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, 'GLOBAL_NEWS.m3u')
+QUALITY = os.path.join(ROOT, 'quality.json')
+PINS = os.path.join(ROOT, 'pins.json')
 
 LANG_ORDER = ['English', 'German', 'French', 'Spanish', 'Arabic']
+TIER_RANK = {'4K': 0, '2K': 1, '1080p': 2, '720p': 3, '576p': 4, 'SD': 5, 'unknown': 6}
+TAG_RANK = {'Not 24/7': 1, 'Geo-blocked': 2, 'Unverified': 3}
 
-# 目录名里带括号会跟「语言后缀」混淆，显式改名
 RENAME = {
     'ABC News (US)': 'ABC News',
     'ABC News (Australia)': 'ABC News Australia',
 }
-
-TAG_RANK = {'Not 24/7': 1, 'Geo-blocked': 2, 'Unverified': 3}
 
 
 def split_display(display):
@@ -55,29 +61,55 @@ def tag_rank(tags):
     return min((TAG_RANK.get(t, 0) for t in tags), default=0)
 
 
+def qinfo(quality, url):
+    q = quality.get(url) or {}
+    return (TIER_RANK.get(q.get('tier', 'unknown'), 6),
+            int(q.get('bw') or 0), int(q.get('h') or 0), int(q.get('w') or 0))
+
+
+HINT = re.compile(r'\((\d{3,4})p\)')
+
+
+def tier_of_height(h):
+    for t, lo in (('4K', 2000), ('2K', 1400), ('1080p', 1000), ('720p', 700), ('576p', 500)):
+        if h >= lo:
+            return t
+    return 'SD' if h else 'unknown'
+
+
+def hint_tier(display):
+    """源站名字里带的 (1080p) 之类标注，探测不到时用作兜底。"""
+    m = HINT.search(display)
+    return tier_of_height(int(m.group(1))) if m else 'unknown'
+
+
 def rebuild(attrs, name):
-    parts = [f'tvg-id="{attrs.get("tvg-id", "")}"', f'tvg-name="{name}"']
+    parts = ['tvg-id="%s"' % attrs.get('tvg-id', ''), 'tvg-name="%s"' % name]
     if attrs.get('tvg-logo'):
-        parts.append(f'tvg-logo="{attrs["tvg-logo"]}"')
+        parts.append('tvg-logo="%s"' % attrs['tvg-logo'])
     if attrs.get('group-title'):
-        parts.append(f'group-title="{attrs["group-title"]}"')
+        parts.append('group-title="%s"' % attrs['group-title'])
     return '#EXTINF:-1 ' + ' '.join(parts) + ',' + name
 
 
-def flush(block):
-    block.sort(key=lambda t: t[0])
-    out = []
-    for _, ext, url in block:
-        out.append(ext)
-        out.append(url)
-    return out
-
-
 def main():
+    quality = json.load(open(QUALITY)) if os.path.exists(QUALITY) else {}
+    pins = json.load(open(PINS)) if os.path.exists(PINS) else {}
+
     lines = open(OUT, encoding='utf-8').read().splitlines()
     out = ['#EXTM3U']
     block = []
     cur_id = None
+    seen_urls = set()
+    portrait = []
+    pinned = 0
+
+    def flush(items):
+        items.sort(key=lambda t: t[0])
+        for _, ext, url in items:
+            out.append(ext)
+            out.append(url)
+
     i = 0
     while i < len(lines):
         line = lines[i]
@@ -91,22 +123,46 @@ def main():
 
         tid = attrs.get('tvg-id', '')
         if tid != cur_id and block:
-            out.extend(flush(block))
+            flush(block)
             block = []
         cur_id = tid
 
+        tier, bw, h, w = qinfo(quality, url)
+        if h and w and h > w:
+            portrait.append(display)
+            continue
+        if tier == 6:                      # 探测不到，退回源站标注
+            tier = TIER_RANK.get(hint_tier(display), 6)
+
         base, lang, tags = split_display(display)
         name = RENAME.get(attrs.get('tvg-name') or base, attrs.get('tvg-name') or base)
-        block.append(((lang_priority(lang), tag_rank(tags), len(block)), rebuild(attrs, name), url))
+        block.append(((tier, lang_priority(lang), -bw, tag_rank(tags), len(block)),
+                      rebuild(attrs, name), url))
+        seen_urls.add(url)
+
+        # 该频道人工核验过的优先线路
+        for extra in pins.get(tid, []):
+            if extra in seen_urls:
+                continue
+            etier, ebw, eh, ew = qinfo(quality, extra)
+            if eh and ew and eh > ew:
+                continue
+            seen_urls.add(extra)
+            pinned += 1
+            block.append(((etier, -1, -ebw, 0, -1), rebuild(attrs, name), extra))
 
     if block:
-        out.extend(flush(block))
+        flush(block)
 
     open(OUT, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 
     exts = [l for l in out if l.startswith('#EXTINF')]
     ids = {re.search(r'tvg-id="([^"]+)"', l).group(1) for l in exts if 'tvg-id=' in l}
     print('postprocess: %d lines / %d channels' % (len(exts), len(ids)))
+    if pinned:
+        print('  pinned extra lines: %d' % pinned)
+    if portrait:
+        print('  dropped portrait streams: %d %s' % (len(portrait), portrait[:4]))
 
 
 if __name__ == '__main__':

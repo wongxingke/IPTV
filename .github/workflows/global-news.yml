@@ -28,6 +28,10 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: 确认 ffprobe 可用
+        run: |
+          command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
       - name: 还原生成器脚本（仅首次）
         run: |
           set -e
@@ -67,7 +71,10 @@ jobs:
       - name: 依据探测结果重新生成
         run: python scripts/global_news/build.py
 
-      - name: 整理展示口径（频道名与线路顺序）
+      - name: 测量线路分辨率与码率
+        run: python scripts/global_news/quality.py
+
+      - name: 整理展示口径（命名、画质排序）
         run: python scripts/global_news/postprocess.py
 
       - name: 发布到仓库根目录
@@ -76,8 +83,13 @@ jobs:
           python - <<'PY'
           import json
           s = json.load(open('scripts/global_news/stats.json'))
+          q = json.load(open('scripts/global_news/quality.json'))
+          tiers = {}
+          for v in q.values():
+              tiers[v['tier']] = tiers.get(v['tier'], 0) + 1
           msg = (f"{s['channels']} channels / {s['lines']} streams "
-                 f"(G{s['by_cat'].get('G',0)} R{s['by_cat'].get('R',0)} B{s['by_cat'].get('B',0)})")
+                 f"(G{s['by_cat'].get('G',0)} R{s['by_cat'].get('R',0)} B{s['by_cat'].get('B',0)})"
+                 f" 4K:{tiers.get('4K',0)}")
           open('.global_news_stats.txt', 'w').write(msg)
           print(msg)
           PY
@@ -86,7 +98,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add GLOBAL_NEWS.m3u scripts/global_news/build.py scripts/global_news/verify.py scripts/global_news/postprocess.py
+          git add GLOBAL_NEWS.m3u scripts/global_news/build.py scripts/global_news/verify.py \
+                  scripts/global_news/quality.py scripts/global_news/postprocess.py scripts/global_news/pins.json
           if git diff --cached --quiet; then
             echo "播放列表无变化，跳过提交。"
           else
