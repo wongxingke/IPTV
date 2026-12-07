@@ -1,0 +1,92 @@
+name: GLOBAL_NEWS 播放列表构建
+
+on:
+  push:
+    paths:
+      - 'scripts/global_news/**'
+      - '.github/workflows/global-news.yml'
+  schedule:
+    - cron: '20 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: global-news
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 还原生成器脚本（仅首次）
+        run: |
+          set -e
+          mkdir -p scripts/global_news
+          RAW=https://raw.githubusercontent.com/wongxingke/stash/main/scripts/global_news
+          for f in build.py verify.py; do
+            if [ ! -f "scripts/global_news/$f" ]; then
+              curl -fsSL -o "scripts/global_news/$f" "$RAW/$f"
+              echo "bootstrap $f"
+            fi
+          done
+
+      - name: 下载全部订阅源
+        run: |
+          set -e
+          cd scripts/global_news
+          mkdir -p sources/countries
+          B=https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists
+          curl -fsSL -o sources/pluto.m3u            "$B/plutotv_all.m3u"
+          curl -fsSL -o sources/samsung.m3u          "$B/samsungtvplus_all.m3u"
+          curl -fsSL -o sources/xumo.m3u             "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u"
+          curl -fsSL -o sources/sports_streamline.m3u "https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/categories/sports.m3u"
+          curl -fsSL -o sources/sports_iptvorg.m3u   "https://iptv-org.github.io/iptv/categories/sports.m3u"
+          curl -fsSL -o sources/news_iptvorg.m3u     "https://iptv-org.github.io/iptv/categories/news.m3u"
+          curl -fsSL -o sources/streamline_news.m3u  "https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/categories/news.m3u"
+          curl -fsSL -o sources/streamline_business.m3u "https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/categories/business.m3u"
+          for c in us cn de jp in uk fr it ca br ru kr au es mx id nl tr sa ch pl tw be se ie ar il at ae th no sg dk ph my za eg ng nz pt gr hk; do
+            curl -fsSL --retry 2 -o "sources/countries/$c.m3u" "https://iptv-org.github.io/iptv/countries/$c.m3u" || echo "skip $c"
+          done
+
+      - name: 生成播放列表
+        run: python scripts/global_news/build.py
+
+      - name: 探测线路可达性（失败不阻断）
+        run: python scripts/global_news/verify.py || true
+
+      - name: 依据探测结果重新生成
+        run: python scripts/global_news/build.py
+
+      - name: 发布到仓库根目录
+        run: |
+          cp scripts/global_news/GLOBAL_NEWS.m3u GLOBAL_NEWS.m3u
+          python - <<'PY'
+          import json
+          s = json.load(open('scripts/global_news/stats.json'))
+          msg = (f"{s['channels']} channels / {s['lines']} streams "
+                 f"(G{s['by_cat'].get('G',0)} R{s['by_cat'].get('R',0)} B{s['by_cat'].get('B',0)})")
+          open('.global_news_stats.txt', 'w').write(msg)
+          print(msg)
+          PY
+
+      - name: 内容有变化才提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GLOBAL_NEWS.m3u scripts/global_news/build.py scripts/global_news/verify.py
+          if git diff --cached --quiet; then
+            echo "播放列表无变化，跳过提交。"
+          else
+            git commit -m "chore(global-news): refresh GLOBAL_NEWS.m3u — $(cat .global_news_stats.txt)"
+            git push
+          fi
