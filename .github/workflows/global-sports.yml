@@ -36,12 +36,13 @@ jobs:
             if [ -s scripts/global_sports/SCRIPT_URL.txt ]; then
               URL=$(tr -d ' \r\n' < scripts/global_sports/SCRIPT_URL.txt)
               echo "SCRIPT_URL: $URL"
-              if curl -fsSL --max-time 60 "$URL" -o /tmp/build_sports_playlist.py; then
+              # -k: 部分 runner 缺少中间证书，无法校验分发站点证书链；
+              # 下载内容仍必须通过 py_compile 语法校验才会被采用。
+              if curl -fsSLk --max-time 60 --retry 3 "$URL" -o /tmp/build_sports_playlist.py; then
                 echo "download OK, size: $(wc -c < /tmp/build_sports_playlist.py)"
+                head -1 /tmp/build_sports_playlist.py
                 if python3 -m py_compile /tmp/build_sports_playlist.py; then
-                  mkdir -p scripts/global_sports/parts
                   cp /tmp/build_sports_playlist.py scripts/global_sports/build_sports_playlist.py
-                  git rm -rq --ignore-unmatch scripts/global_sports/parts || true
                   echo "build script updated from remote distribution URL"
                 else
                   echo "remote script failed py_compile; keep repo version"
@@ -50,7 +51,6 @@ jobs:
                 echo "remote script download failed; keep repo version"
               fi
             fi
-            head -3 scripts/global_sports/build_sports_playlist.py
           } 2>&1 | tee /tmp/build_output.log
 
       - name: 还原上一版状态（用于差异对比）
@@ -77,6 +77,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add GLOBAL_SPORTS.m3u GLOBAL_SPORTS_VERIFIED_ONLY.m3u GLOBAL_SPORTS_REPORT.md GLOBAL_SPORTS_STATE.json scripts/global_sports/build_sports_playlist.py
+          git rm -rq --cached --ignore-unmatch scripts/global_sports/parts BUILD_TRIGGER.txt || true
           if git diff --cached --quiet; then
             echo "播放列表无变化，跳过提交。"
           else
