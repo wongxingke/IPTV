@@ -1,0 +1,12 @@
+SCRIPT_URL: https://dpaste.com/2ZXASQXMU.txt
+curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.
+remote script download failed; keep repo version
+PENDINGTraceback (most recent call last):
+  File "/home/runner/work/IPTV/IPTV/scripts/global_sports/build_sports_playlist.py", line 1, in <module>
+    PENDING
+NameError: name 'PENDING' is not defined
