@@ -1,0 +1,59 @@
+name: GLOBAL_SPORTS 播放列表构建
+
+on:
+  push:
+    paths:
+      - 'scripts/global_sports/**'
+      - '.github/workflows/global-sports.yml'
+  schedule:
+    - cron: '35 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: global-sports
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 还原上一版状态（用于差异对比）
+        run: |
+          if [ -f GLOBAL_SPORTS_STATE.json ]; then
+            mkdir -p scripts/global_sports/output
+            cp GLOBAL_SPORTS_STATE.json scripts/global_sports/output/
+          fi
+
+      - name: 构建播放列表（下载订阅源、筛选去重、HTTP 校验）
+        run: python scripts/global_sports/build_sports_playlist.py --workers 24
+
+      - name: 发布到仓库根目录
+        run: |
+          cp scripts/global_sports/output/GLOBAL_SPORTS.m3u GLOBAL_SPORTS.m3u
+          cp scripts/global_sports/output/GLOBAL_SPORTS_VERIFIED_ONLY.m3u GLOBAL_SPORTS_VERIFIED_ONLY.m3u
+          cp scripts/global_sports/output/GLOBAL_SPORTS_REPORT.md GLOBAL_SPORTS_REPORT.md
+          cp scripts/global_sports/output/GLOBAL_SPORTS_STATE.json GLOBAL_SPORTS_STATE.json
+
+      - name: 内容有变化才提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GLOBAL_SPORTS.m3u GLOBAL_SPORTS_VERIFIED_ONLY.m3u GLOBAL_SPORTS_REPORT.md GLOBAL_SPORTS_STATE.json
+          if git diff --cached --quiet; then
+            echo "播放列表无变化，跳过提交。"
+          else
+            git commit -m "chore(global-sports): refresh GLOBAL_SPORTS.m3u (scheduled build)"
+            git push
+          fi
