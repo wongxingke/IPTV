@@ -9,8 +9,9 @@
 
 规则：
 1. 频道名 = tvg-name，无语言后缀、无状态方括号；一个媒体在播放器里只有一个名字。
-2. 线路顺序：4K → 1440p → 1080p → 720p → 576p → SD → 无法测量；
-   同档再按语言（英语优先）、再按码率从高到低。
+2. 线路顺序：先排可播的（未标记 > 限时 > 地区锁 > 确认失效），
+   同组内再按画质 4K → 1440p → 1080p → 720p → 576p → SD → 未知，
+   同画质再按语言（英语优先）、再按码率从高到低。
 3. 竖屏流（高 > 宽）剔除，那是社交平台竖向直播，不是电视信号。
 4. pins.json 可给指定频道插入人工核验过的优先线路（放在最前）。
 
@@ -26,7 +27,8 @@ QUALITY = os.path.join(ROOT, 'quality.json')
 PINS = os.path.join(ROOT, 'pins.json')
 
 LANG_ORDER = ['English', 'German', 'French', 'Spanish', 'Arabic']
-TIER_RANK = {'4K': 0, '2K': 1, '1080p': 2, '720p': 3, '576p': 4, 'SD': 5, 'unknown': 6}
+# 未测到的排在 1080p 之后、720p 之前：多半是被机房 IP 挡住的官方高清流，不能当低画质处理
+TIER_RANK = {'4K': 0, '2K': 1, '1080p': 2, 'unknown': 3, '720p': 4, '576p': 5, 'SD': 6}
 TAG_RANK = {'Not 24/7': 1, 'Geo-blocked': 2, 'Unverified': 3}
 
 RENAME = {
@@ -63,7 +65,7 @@ def tag_rank(tags):
 
 def qinfo(quality, url):
     q = quality.get(url) or {}
-    return (TIER_RANK.get(q.get('tier', 'unknown'), 6),
+    return (TIER_RANK.get(q.get('tier', 'unknown'), 3),
             int(q.get('bw') or 0), int(q.get('h') or 0), int(q.get('w') or 0))
 
 
@@ -131,12 +133,13 @@ def main():
         if h and w and h > w:
             portrait.append(display)
             continue
-        if tier == 6:                      # 探测不到，退回源站标注
-            tier = TIER_RANK.get(hint_tier(display), 6)
+        if tier == 3:                      # 探测不到，退回源站标注
+            tier = TIER_RANK.get(hint_tier(display), 3)
 
         base, lang, tags = split_display(display)
         name = RENAME.get(attrs.get('tvg-name') or base, attrs.get('tvg-name') or base)
-        block.append(((tier, lang_priority(lang), -bw, tag_rank(tags), len(block)),
+        # 先看能不能播（未被标记 / 限时 / 地区锁 / 失效），再比画质
+        block.append(((tag_rank(tags), tier, lang_priority(lang), -bw, len(block)),
                       rebuild(attrs, name), url))
         seen_urls.add(url)
 
@@ -149,7 +152,7 @@ def main():
                 continue
             seen_urls.add(extra)
             pinned += 1
-            block.append(((etier, -1, -ebw, 0, -1), rebuild(attrs, name), extra))
+            block.append(((0, etier, -1, -ebw, -1), rebuild(attrs, name), extra))
 
     if block:
         flush(block)
