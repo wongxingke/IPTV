@@ -58,9 +58,11 @@ jobs:
           curl -fsSL -o sources/news_iptvorg.m3u     "https://iptv-org.github.io/iptv/categories/news.m3u"
           curl -fsSL -o sources/streamline_news.m3u  "https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/categories/news.m3u"
           curl -fsSL -o sources/streamline_business.m3u "https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/categories/business.m3u"
-          for c in us cn de jp in uk fr it ca br ru kr au es mx id nl tr sa ch pl tw be se ie ar il at ae th no sg dk ph my za eg ng nz pt gr hk; do
+          for c in us cn de jp in uk fr it ca br ru kr au es mx id nl tr sa ch pl tw be se ie ar il at ae th no sg dk ph my za eg ng nz pt gr hk mo; do
             curl -fsSL --retry 2 -o "sources/countries/$c.m3u" "https://iptv-org.github.io/iptv/countries/$c.m3u" || echo "skip $c"
           done
+          # 人工核验的固定线路（官方只提供 DASH 的频道，如蒙古 MNB）
+          cp extra.m3u sources/extra.m3u
 
       - name: 生成播放列表
         run: python scripts/global_news/build.py
@@ -99,7 +101,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add GLOBAL_NEWS.m3u scripts/global_news/build.py scripts/global_news/verify.py \
-                  scripts/global_news/quality.py scripts/global_news/postprocess.py scripts/global_news/pins.json
+                  scripts/global_news/quality.py scripts/global_news/postprocess.py \
+                  scripts/global_news/pins.json scripts/global_news/extra.m3u
           if git diff --cached --quiet; then
             echo "播放列表无变化，跳过提交。"
           else

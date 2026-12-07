@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="MNBWorld.mn" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" group-title="News",MNB World (1080p)
+https://live.mnb.mn/hls/mnb_world.stream.m3u8
+#EXTINF:-1 tvg-id="MNB.mn" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" group-title="News",MNB (1080p)
+https://live.mnb.mn/hls/mnb.stream.m3u8
