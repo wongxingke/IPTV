@@ -1,13 +1,13 @@
 # GLOBAL_SPORTS 自动整合执行报告
 
-- 生成时间：2026-12-12T18:52:29+00:00
+- 生成时间：2026-12-13T18:21:04+00:00
 - 最终播放列表：`GLOBAL_SPORTS.m3u`
 - 严格已验证版：`GLOBAL_SPORTS_VERIFIED_ONLY.m3u`（仅含本次 HTTP 已验证线路）
 - 保留频道（含未验证候选）：**181**
-- 已验证频道：**103**
-- 保留线路（已验证 + 未验证）：**562**
-- 已验证线路：**364**
-- 未验证候选线路：**198**
+- 已验证频道：**97**
+- 保留线路（已验证 + 未验证）：**561**
+- 已验证线路：**359**
+- 未验证候选线路：**202**
 - 失效候选线路（已剔除）：**43**
 - 多线路频道（含未验证候选）：**87**
 
@@ -15,9 +15,9 @@
 
 | 数据源 | EXTINF 条目 | 状态 |
 |---|---:|---|
-| Pluto TV | 3143 | 成功 |
+| Pluto TV | 3142 | 成功 |
 | Streamline IPTV | 286 | 成功 |
-| IPTV-org | 506 | 成功 |
+| IPTV-org | 507 | 成功 |
 | Samsung TV Plus | 2705 | 成功 |
 | Xumo Play | 444 | 成功 |
 | TW/HK/SG Community | 2481 | 成功 |
@@ -27,19 +27,19 @@
 
 - 新增保留频道：0
 - 移除保留频道：0
-- 新增保留线路：99
-- 移除保留线路：102
+- 新增保留线路：89
+- 移除保留线路：90
 
 ## 体育项目覆盖
 
 | 分类 | 保留频道数 | 已验证频道数 |
 |---|---:|---:|
-| 综合体育 | 105 | 42 |
+| 综合体育 | 105 | 38 |
 | 足球 | 7 | 5 |
 | 篮球 | 4 | 4 |
 | 赛车 | 12 | 10 |
 | 网球 | 6 | 4 |
-| 高尔夫 | 9 | 6 |
+| 高尔夫 | 9 | 4 |
 | 格斗 | 11 | 10 |
 | 棒球 | 1 | 1 |
 | 冰球 | 3 | 2 |
@@ -61,7 +61,7 @@
 | North America | FS2 | 仅找到候选线路，本环境未验证 | FS2 | 1 | 0 |
 | North America | NBC Sports | 已覆盖（含已验证线路） | NBC Sports NOW | 6 | 5 |
 | North America | CBS Sports Network | 未找到候选直播资源 | — | 0 | 0 |
-| North America | NBA TV | 已覆盖（含已验证线路） | NBA TV | 8 | 6 |
+| North America | NBA TV | 已覆盖（含已验证线路） | NBA TV | 8 | 7 |
 | North America | NFL Network | 未找到候选直播资源 | — | 0 | 0 |
 | North America | MLB Network | 未找到候选直播资源 | — | 0 | 0 |
 | North America | NHL Network | 已覆盖（含已验证线路） | NHL Network | 1 | 1 |
@@ -72,8 +72,8 @@
 | Europe | Sky Sports F1 | 未找到候选直播资源 | — | 0 | 0 |
 | Europe | Sky Sports Football | 仅找到候选线路，本环境未验证 | Sky Sports Football | 1 | 0 |
 | Europe | Sky Sports Cricket | 未找到候选直播资源 | — | 0 | 0 |
-| Europe | TNT Sports | 已覆盖（含已验证线路） | TNT Sports | 3 | 1 |
-| Europe | Eurosport 1 | 已覆盖（含已验证线路） | Eurosport 1 | 2 | 1 |
+| Europe | TNT Sports | 仅找到候选线路，本环境未验证 | TNT Sports | 2 | 0 |
+| Europe | Eurosport 1 | 仅找到候选线路，本环境未验证 | Eurosport 1 | 2 | 0 |
 | Europe | Eurosport 2 | 已覆盖（含已验证线路） | Eurosport 2 | 12 | 6 |
 | Europe | Canal+ Sport | 未找到候选直播资源 | — | 0 | 0 |
 | Europe | Sport1 | 已覆盖（含已验证线路） | Sport1 | 3 | 3 |
@@ -103,7 +103,7 @@
 | Asia & Oceania | JTBC Golf | 已覆盖（含已验证线路） | JTBC Golf | 1 | 1 |
 | Asia & Oceania | Star Sports | 已覆盖（含已验证线路） | Star Sports Khel | 1 | 1 |
 | Asia & Oceania | Sony Sports Network | 未找到候选直播资源 | — | 0 | 0 |
-| Asia & Oceania | Willow | 已覆盖（含已验证线路） | Willow | 11 | 9 |
+| Asia & Oceania | Willow | 已覆盖（含已验证线路） | Willow | 11 | 8 |
 | Asia & Oceania | Astro SuperSport | 未找到候选直播资源 | — | 0 | 0 |
 | Asia & Oceania | Sky Sport | 未找到候选直播资源 | — | 0 | 0 |
 | Asia & Oceania | beIN SPORTS Asia | 未找到候选直播资源 | — | 0 | 0 |
@@ -111,7 +111,7 @@
 | South America | Premiere | 未找到候选直播资源 | — | 0 | 0 |
 | South America | TyC Sports | 已覆盖（含已验证线路） | TyC Sports | 1 | 1 |
 | South America | Win Sports | 已覆盖（含已验证线路） | Win Sports | 1 | 1 |
-| South America | Claro Sports | 已覆盖（含已验证线路） | Claro Sports | 2 | 1 |
+| South America | Claro Sports | 已覆盖（含已验证线路） | Claro Sports | 3 | 2 |
 | South America | GolTV | 未找到候选直播资源 | — | 0 | 0 |
 
 ## 媒体品牌统计
@@ -125,8 +125,8 @@
 | CCTV | 6 | 8 | 4 |
 | Sky Sport | 6 | 7 | 0 |
 | Sport TV | 6 | 6 | 0 |
-| Eurosport | 5 | 17 | 8 |
-| Arena Sport | 5 | 6 | 1 |
+| Eurosport | 5 | 17 | 7 |
+| Arena Sport | 5 | 6 | 0 |
 | Hub Sports | 5 | 5 | 0 |
 | Sky Sports | 5 | 5 | 2 |
 | Pluto TV | 4 | 33 | 17 |
@@ -144,11 +144,11 @@
 | Win Sports | 2 | 2 | 2 |
 | FIFA | 1 | 46 | 35 |
 | Red Bull | 1 | 26 | 23 |
-| UFC | 1 | 18 | 16 |
+| UFC | 1 | 17 | 15 |
 | NFL | 1 | 16 | 15 |
 | Strongman | 1 | 15 | 15 |
-| Willow | 1 | 11 | 9 |
-| NBA | 1 | 8 | 6 |
+| Willow | 1 | 11 | 8 |
+| NBA | 1 | 8 | 7 |
 | PFL | 1 | 8 | 5 |
 | Rally | 1 | 8 | 5 |
 | SportsGrid | 1 | 8 | 8 |
@@ -166,6 +166,7 @@
 | Sportitalia | 1 | 4 | 2 |
 | Bellator | 1 | 3 | 2 |
 | Big 12 | 1 | 3 | 3 |
+| Claro Sports | 1 | 3 | 2 |
 | Formula 1 | 1 | 3 | 2 |
 | MotoAmerica | 1 | 3 | 2 |
 | NHRA | 1 | 3 | 3 |
@@ -173,9 +174,7 @@
 | ONE Championship | 1 | 3 | 3 |
 | Retake | 1 | 3 | 3 |
 | Sport1 | 1 | 3 | 3 |
-| TNT Sports | 1 | 3 | 1 |
 | Adventure Sports | 1 | 2 | 1 |
-| Claro Sports | 1 | 2 | 1 |
 | DD Sports | 1 | 2 | 2 |
 | Eurovision | 1 | 2 | 2 |
 | GINX | 1 | 2 | 0 |
@@ -183,14 +182,15 @@
 | Golf Channel | 1 | 2 | 2 |
 | MotoGP | 1 | 2 | 2 |
 | RAI | 1 | 2 | 2 |
-| RTVE | 1 | 2 | 1 |
+| RTVE | 1 | 2 | 2 |
 | Sports First | 1 | 2 | 2 |
 | Stadium | 1 | 2 | 2 |
 | SuperTennis | 1 | 2 | 2 |
+| TNT Sports | 1 | 2 | 0 |
 | TRT | 1 | 2 | 1 |
 | Zhilin | 1 | 2 | 0 |
 | Astro | 1 | 1 | 1 |
-| Canal+ | 1 | 1 | 1 |
+| Canal+ | 1 | 1 | 0 |
 | Extreme Sports | 1 | 1 | 0 |
 | Fight Network | 1 | 1 | 0 |
 | FITE | 1 | 1 | 1 |
@@ -206,9 +206,9 @@
 | Star Sports | 1 | 1 | 1 |
 | Ten Sports | 1 | 1 | 0 |
 | The Cycling Channel | 1 | 1 | 0 |
-| TV 2 | 1 | 1 | 1 |
+| TV 2 | 1 | 1 | 0 |
 | TVP | 1 | 1 | 1 |
-| V Sport | 1 | 1 | 1 |
+| V Sport | 1 | 1 | 0 |
 | Videoland | 1 | 1 | 0 |
 | Volleyball | 1 | 1 | 1 |
 
@@ -220,8 +220,8 @@
 | Red Bull TV | 26 |
 | Tennis Channel | 23 |
 | Pluto TV Snooker 900 | 18 |
-| UFC | 18 |
 | PGA TOUR | 17 |
+| UFC | 17 |
 | NFL Channel | 16 |
 | Strongman Champions League | 15 |
 | Eurosport 2 | 12 |
@@ -255,6 +255,7 @@
 | Bellator MMA | 3 |
 | Big 12 Studios | 3 |
 | CBS Sports Golazo Network | 3 |
+| Claro Sports | 3 |
 | DAZN Ringside | 3 |
 | ESPN2 | 3 |
 | ESPN4 | 3 |
@@ -267,13 +268,11 @@
 | Retake E-sport Live | 3 |
 | Sport1 | 3 |
 | Tennis Channel 2 | 3 |
-| TNT Sports | 3 |
 | 博斯無限 | 3 |
 | Adventure Sports Network | 2 |
 | Arena Sport Premium 1 | 2 |
 | CCTV-16 | 2 |
 | CCTV-5+ | 2 |
-| Claro Sports | 2 |
 | DAZN 1 | 2 |
 | DAZN 2 | 2 |
 | DAZN Combat | 2 |
@@ -299,6 +298,7 @@
 | Stadium | 2 |
 | SuperTennis | 2 |
 | Teledeporte | 2 |
+| TNT Sports | 2 |
 | TRT Spor | 2 |
 | 博斯網球 | 2 |
 | 博斯魅力 | 2 |
