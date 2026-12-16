@@ -1,13 +1,13 @@
 # GLOBAL_SPORTS 自动整合执行报告
 
-- 生成时间：2026-12-15T23:44:08+00:00
+- 生成时间：2026-12-16T14:47:37+00:00
 - 最终播放列表：`GLOBAL_SPORTS.m3u`
 - 严格已验证版：`GLOBAL_SPORTS_VERIFIED_ONLY.m3u`（仅含本次 HTTP 已验证线路）
 - 保留频道（含未验证候选）：**181**
 - 已验证频道：**99**
 - 保留线路（已验证 + 未验证）：**568**
-- 已验证线路：**379**
-- 未验证候选线路：**189**
+- 已验证线路：**399**
+- 未验证候选线路：**169**
 - 失效候选线路（已剔除）：**39**
 - 多线路频道（含未验证候选）：**87**
 
@@ -15,29 +15,20 @@
 
 | 数据源 | EXTINF 条目 | 状态 |
 |---|---:|---|
-| Pluto TV | 3155 | 成功 |
+| Pluto TV | 3157 | 成功 |
 | Streamline IPTV | 289 | 成功 |
-| IPTV-org | 531 | 成功 |
-| Samsung TV Plus | 2705 | 成功 |
-| Xumo Play | 444 | 成功 |
+| IPTV-org | 532 | 成功 |
+| Samsung TV Plus | 2708 | 成功 |
+| Xumo Play | 445 | 成功 |
 | TW/HK/SG Community | 2481 | 成功 |
 | TW/HK/SG Community 2 | 1249 | 成功 |
 
 ## 相对上一版变化
 
 - 新增保留频道：0
-- 移除保留频道：6
-- 新增保留线路：93
-- 移除保留线路：109
-
-### 移除频道
-
-- Sky Sports F1
-- Sky Sports NFL
-- 博斯高球 1
-- 愛爾達體育 1
-- 愛爾達體育 2
-- 愛爾達體育 3
+- 移除保留频道：0
+- 新增保留线路：89
+- 移除保留线路：89
 
 ## 体育项目覆盖
 
@@ -68,7 +59,7 @@
 | North America | FOX Sports | 已覆盖（含已验证线路） | FOX Sports | 4 | 3 |
 | North America | FS1 | 已覆盖（含已验证线路） | FS1 | 1 | 1 |
 | North America | FS2 | 仅找到候选线路，本环境未验证 | FS2 | 1 | 0 |
-| North America | NBC Sports | 已覆盖（含已验证线路） | NBC Sports NOW | 6 | 5 |
+| North America | NBC Sports | 已覆盖（含已验证线路） | NBC Sports NOW | 6 | 6 |
 | North America | CBS Sports Network | 未找到候选直播资源 | — | 0 | 0 |
 | North America | NBA TV | 已覆盖（含已验证线路） | NBA TV | 8 | 6 |
 | North America | NFL Network | 未找到候选直播资源 | — | 0 | 0 |
@@ -112,7 +103,7 @@
 | Asia & Oceania | JTBC Golf | 已覆盖（含已验证线路） | JTBC Golf | 1 | 1 |
 | Asia & Oceania | Star Sports | 已覆盖（含已验证线路） | Star Sports Khel | 1 | 1 |
 | Asia & Oceania | Sony Sports Network | 未找到候选直播资源 | — | 0 | 0 |
-| Asia & Oceania | Willow | 已覆盖（含已验证线路） | Willow | 11 | 8 |
+| Asia & Oceania | Willow | 已覆盖（含已验证线路） | Willow | 11 | 9 |
 | Asia & Oceania | Astro SuperSport | 未找到候选直播资源 | — | 0 | 0 |
 | Asia & Oceania | Sky Sport | 未找到候选直播资源 | — | 0 | 0 |
 | Asia & Oceania | beIN SPORTS Asia | 未找到候选直播资源 | — | 0 | 0 |
@@ -120,7 +111,7 @@
 | South America | Premiere | 未找到候选直播资源 | — | 0 | 0 |
 | South America | TyC Sports | 已覆盖（含已验证线路） | TyC Sports | 1 | 1 |
 | South America | Win Sports | 已覆盖（含已验证线路） | Win Sports | 1 | 1 |
-| South America | Claro Sports | 已覆盖（含已验证线路） | Claro Sports | 3 | 2 |
+| South America | Claro Sports | 已覆盖（含已验证线路） | Claro Sports | 3 | 3 |
 | South America | GolTV | 未找到候选直播资源 | — | 0 | 0 |
 
 ## 媒体品牌统计
@@ -138,44 +129,44 @@
 | Arena Sport | 5 | 6 | 0 |
 | Hub Sports | 5 | 5 | 0 |
 | Sky Sports | 5 | 5 | 2 |
-| Pluto TV | 4 | 33 | 20 |
+| Pluto TV | 4 | 33 | 25 |
 | beIN SPORTS | 4 | 17 | 14 |
-| RACER | 4 | 12 | 11 |
+| RACER | 4 | 12 | 10 |
 | FOX Sports | 4 | 7 | 5 |
 | J SPORTS | 4 | 4 | 0 |
 | Tennis Channel | 2 | 26 | 18 |
-| PGA TOUR | 2 | 22 | 16 |
-| CBS Sports | 2 | 7 | 7 |
+| PGA TOUR | 2 | 22 | 17 |
+| CBS Sports | 2 | 7 | 6 |
 | ON Sport | 2 | 2 | 0 |
 | Setanta Sports | 2 | 2 | 2 |
 | SporTV | 2 | 2 | 0 |
 | TyC Sports | 2 | 2 | 2 |
 | Win Sports | 2 | 2 | 2 |
-| FIFA | 1 | 46 | 36 |
-| Red Bull | 1 | 26 | 25 |
-| UFC | 1 | 17 | 15 |
-| NFL | 1 | 16 | 15 |
+| FIFA | 1 | 46 | 42 |
+| Red Bull | 1 | 26 | 24 |
+| UFC | 1 | 17 | 17 |
+| NFL | 1 | 16 | 16 |
 | Strongman | 1 | 15 | 15 |
-| Willow | 1 | 11 | 8 |
+| Willow | 1 | 11 | 9 |
 | NBA | 1 | 8 | 6 |
-| PFL | 1 | 8 | 5 |
-| Rally | 1 | 8 | 6 |
+| PFL | 1 | 8 | 6 |
+| Rally | 1 | 8 | 7 |
 | SportsGrid | 1 | 8 | 8 |
 | FloSports | 1 | 6 | 6 |
-| NBC Sports | 1 | 6 | 5 |
+| NBC Sports | 1 | 6 | 6 |
 | Sportitalia | 1 | 6 | 2 |
 | ACC | 1 | 5 | 5 |
 | FUEL TV | 1 | 5 | 5 |
-| MLB | 1 | 5 | 3 |
+| MLB | 1 | 5 | 4 |
 | More Than Sports | 1 | 5 | 5 |
-| RugbyPass | 1 | 5 | 4 |
+| RugbyPass | 1 | 5 | 5 |
 | World of Freesports | 1 | 5 | 5 |
 | Cricket Gold | 1 | 4 | 4 |
 | fubo | 1 | 4 | 4 |
 | NASCAR | 1 | 4 | 3 |
-| Bellator | 1 | 3 | 2 |
+| Bellator | 1 | 3 | 3 |
 | Big 12 | 1 | 3 | 3 |
-| Claro Sports | 1 | 3 | 2 |
+| Claro Sports | 1 | 3 | 3 |
 | Formula 1 | 1 | 3 | 2 |
 | MotoAmerica | 1 | 3 | 2 |
 | NHRA | 1 | 3 | 3 |
