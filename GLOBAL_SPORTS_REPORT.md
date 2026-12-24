@@ -1,23 +1,23 @@
 # GLOBAL_SPORTS 自动整合执行报告
 
-- 生成时间：2026-12-23T10:47:55+00:00
+- 生成时间：2026-12-24T10:52:04+00:00
 - 最终播放列表：`GLOBAL_SPORTS.m3u`
 - 严格已验证版：`GLOBAL_SPORTS_VERIFIED_ONLY.m3u`（仅含本次 HTTP 已验证线路）
 - 保留频道（含未验证候选）：**172**
 - 已验证频道：**106**
-- 保留线路（已验证 + 未验证）：**557**
-- 已验证线路：**381**
-- 未验证候选线路：**176**
-- 失效候选线路（已剔除）：**39**
+- 保留线路（已验证 + 未验证）：**559**
+- 已验证线路：**382**
+- 未验证候选线路：**177**
+- 失效候选线路（已剔除）：**34**
 - 多线路频道（含未验证候选）：**85**
 
 ## 数据源
 
 | 数据源 | EXTINF 条目 | 状态 |
 |---|---:|---|
-| Pluto TV | 3169 | 成功 |
-| Streamline IPTV | 287 | 成功 |
-| IPTV-org | 550 | 成功 |
+| Pluto TV | 3171 | 成功 |
+| Streamline IPTV | 285 | 成功 |
+| IPTV-org | 547 | 成功 |
 | Samsung TV Plus | 2708 | 成功 |
 | Xumo Play | 445 | 成功 |
 | TW/HK/SG Community | 2481 | 成功 |
@@ -26,14 +26,9 @@
 ## 相对上一版变化
 
 - 新增保留频道：0
-- 移除保留频道：2
-- 新增保留线路：59
-- 移除保留线路：64
-
-### 移除频道
-
-- ESPN7
-- The Cycling Channel
+- 移除保留频道：0
+- 新增保留线路：90
+- 移除保留线路：88
 
 ## 体育项目覆盖
 
@@ -56,7 +51,7 @@
 
 | 地区 | 重点媒体/频道 | 状态 | 已收录候选频道 | 保留线路 | 已验证线路 |
 |---|---|---|---|---:|---:|
-| North America | ESPN | 已覆盖（含已验证线路） | ESPN | 6 | 2 |
+| North America | ESPN | 已覆盖（含已验证线路） | ESPN | 6 | 3 |
 | North America | ESPN2 | 已覆盖（含已验证线路） | ESPN2 | 3 | 2 |
 | North America | ESPNews | 未找到候选直播资源 | — | 0 | 0 |
 | North America | ESPNU | 已覆盖（含已验证线路） | ESPNU | 2 | 2 |
@@ -124,7 +119,7 @@
 | 媒体品牌 | 保留频道数 | 保留线路数 | 已验证线路数 |
 |---|---:|---:|---:|
 | Now Sports | 11 | 12 | 0 |
-| ESPN | 10 | 24 | 13 |
+| ESPN | 10 | 24 | 14 |
 | DAZN | 10 | 18 | 11 |
 | Sportcast | 6 | 10 | 0 |
 | CCTV | 6 | 8 | 4 |
@@ -159,6 +154,7 @@
 | SportsGrid | 1 | 8 | 8 |
 | FloSports | 1 | 6 | 6 |
 | NBC Sports | 1 | 6 | 5 |
+| Sportitalia | 1 | 6 | 4 |
 | ACC | 1 | 5 | 5 |
 | FUEL TV | 1 | 5 | 5 |
 | MLB | 1 | 5 | 3 |
@@ -168,7 +164,6 @@
 | Cricket Gold | 1 | 4 | 4 |
 | fubo | 1 | 4 | 4 |
 | NASCAR | 1 | 4 | 3 |
-| Sportitalia | 1 | 4 | 4 |
 | Bellator | 1 | 3 | 2 |
 | Big 12 | 1 | 3 | 3 |
 | Claro Sports | 1 | 3 | 2 |
@@ -238,6 +233,7 @@
 | FloHockey | 6 |
 | NBC Sports NOW | 6 |
 | RACER Select | 6 |
+| Sportitalia | 6 |
 | ACC Digital Network | 5 |
 | FUEL TV | 5 |
 | GolfPass | 5 |
@@ -251,7 +247,6 @@
 | fubo Sports Network | 4 |
 | NASCAR Channel | 4 |
 | Pluto TV Handball Live | 4 |
-| Sportitalia | 4 |
 | beIN SPORTS 1 | 3 |
 | Bellator MMA | 3 |
 | Big 12 Studios | 3 |
