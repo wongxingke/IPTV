@@ -1,11 +1,7 @@
 #EXTM3U x-tvg-url="https://iptv-org.github.io/iptv/categories/sports.m3u"
-# Playlist generated: 2027-01-01T11:45:37+00:00
+# Playlist generated: 2027-01-02T10:45:32+00:00
 # Verified and unverified candidate lines are retained; failed lines are excluded.
 # Unverified lines are labelled in the display name; see GLOBAL_SPORTS_VALIDATION.csv.
-#EXTINF:-1 tvg-id="ESPN.us@SD" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",ESPN
-http://23.237.104.27:8080/USA_ESPN1/index.m3u8
-#EXTINF:-1 tvg-id="ESPN.us@HD" tvg-name="ESPN" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",ESPN
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Colombia" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="Colombia" tvg-language="spa" group-title="综合体育",ESPN
 http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Argentina" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="Argentina" tvg-language="spa" group-title="综合体育",ESPN
@@ -14,8 +10,6 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Mexico" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="Mexico" tvg-language="spa" group-title="综合体育",ESPN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
 https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8
-#EXTINF:-1 tvg-id="ESPN.br@SD" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="Brazil" tvg-language="por" group-title="综合体育",ESPN
-http://181.78.197.59:8000/play/a07z/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-name="ESPN2" tvg-logo="https://i.imgur.com/00tsvjE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",ESPN2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-name="ESPN2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" tvg-country="Colombia" tvg-language="spa" group-title="综合体育",ESPN2
@@ -32,14 +26,10 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@Argentina" tvg-name="ESPN3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" tvg-country="Argentina" tvg-language="spa" group-title="综合体育",ESPN3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8
-#EXTINF:-1 tvg-id="ESPN3.br@SD" tvg-name="ESPN3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" tvg-country="Brazil" tvg-language="por" group-title="综合体育",ESPN3
-http://190.83.2.182:8090/ESPN3/index.m3u8
 #EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-name="ESPN3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" tvg-country="Latin America" group-title="综合体育",ESPN3
 http://38.250.174.39:8199/play/a01l/index.m3u8
 #EXTINF:-1 tvg-id="ESPN3" tvg-name="ESPN3" group-title="综合体育",ESPN3
 http://php.jdshipin.com:8880/xsj.php?id=espn3
-#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-name="ESPN4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-country="Brazil" tvg-language="por" group-title="综合体育",ESPN4
-http://181.78.197.59:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-name="ESPN4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-country="Latin America" group-title="综合体育",ESPN4
 http://38.250.174.39:8199/play/a03i/index.m3u8
 #EXTINF:-1 tvg-id="ESPN4" tvg-name="ESPN4" group-title="综合体育",ESPN4
@@ -57,10 +47,10 @@ https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 https://jmp2.uk/stvp-US34000040T
 #EXTINF:-1 tvg-id="5a74b8e1e22a61737979c6bf" tvg-name="FOX Sports" tvg-logo="https://images.pluto.tv/channels/5a74b8e1e22a61737979c6bf/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",FOX Sports
 https://jmp2.uk/plu-5a74b8e1e22a61737979c6bf.m3u8
-#EXTINF:-1 tvg-id="99991196" tvg-name="FOX Sports" tvg-logo="https://image.xumo.com/v1/channels/channel/99991196/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="综合体育",FOX Sports
-https://dbrb49pjoymg4.cloudfront.net/10001/99991196/hls/xumo.m3u8?ads.xumo_channelId=99991196&ads._fw_ifa_type=&ads._fw_did=ff1ee5b3-a859-4b60-b03d-1cf435b6098d&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=FoxSports&ads.csid=xumo_web_FoxSports_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_rating=&ads.xumo_contentId=142&ads.xumo_contentName=FoxSports&ads.xumo_providerId=142&ads.xumo_providerName=FoxSports&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991196&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 #EXTINF:-1 tvg-id="US2700001QY" tvg-name="FOX Sports" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2700001QY_20260421T143236SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",FOX Sports
 https://jmp2.uk/stvp-US2700001QY
+#EXTINF:-1 tvg-id="99991196" tvg-name="FOX Sports" tvg-logo="https://image.xumo.com/v1/channels/channel/99991196/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="综合体育",FOX Sports
+https://dbrb49pjoymg4.cloudfront.net/10001/99991196/hls/xumo.m3u8?ads.xumo_channelId=99991196&ads._fw_ifa_type=&ads._fw_did=f6855580-a2f7-49ed-b8d0-d5bc9836bde3&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=FoxSports&ads.csid=xumo_web_FoxSports_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_rating=&ads.xumo_contentId=142&ads.xumo_contentName=FoxSports&ads.xumo_providerId=142&ads.xumo_providerName=FoxSports&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991196&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 #EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-name="FS1" tvg-logo="https://i.imgur.com/O9BapV9.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",FS1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1 tvg-id="FoxSports2.us@HD" tvg-name="FS2" tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",FS2
@@ -74,15 +64,15 @@ https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="6549306c83595c000815a696" tvg-name="NBC Sports NOW" tvg-logo="https://images.pluto.tv/channels/6549306c83595c000815a696/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",NBC Sports NOW
 https://jmp2.uk/plu-6549306c83595c000815a696.m3u8
 #EXTINF:-1 tvg-id="99951253" tvg-name="NBC Sports NOW" tvg-logo="https://image.xumo.com/v1/channels/channel/99951253/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="综合体育",NBC Sports NOW
-https://d4whmvwm0rdvi.cloudfront.net/10007/99951253/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951253&ads.xumo_streamId=99951253&ads.channelId=99951253&ads.asnw=169843&ads.afid=380753925&ads.sfid=19208128&ads.csid=xumo_web_NBCUSports_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3929&ads.xumo_contentName=NBCUSports&ads.xumo_providerId=3929&ads.xumo_providerName=NBCUSports&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=9bc3c1f0-add6-478a-8629-b97c62ffeae1&ads._fw_vcid2=512116:9bc3c1f0-add6-478a-8629-b97c62ffeae1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951253/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951253&ads.xumo_streamId=99951253&ads.channelId=99951253&ads.asnw=169843&ads.afid=380753925&ads.sfid=19208128&ads.csid=xumo_web_NBCUSports_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3929&ads.xumo_contentName=NBCUSports&ads.xumo_providerId=3929&ads.xumo_providerName=NBCUSports&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=88ed875b-073f-4dba-8338-75a32ca95d81&ads._fw_vcid2=512116:88ed875b-073f-4dba-8338-75a32ca95d81&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
 #EXTINF:-1 tvg-id="USBD420002446" tvg-name="NBC Sports NOW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD420002446_20250729T010447SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",NBC Sports NOW
 https://jmp2.uk/stvp-USBD420002446
 #EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-name="CBS Sports HQ" tvg-logo="https://i.imgur.com/q8BENJg.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",CBS Sports HQ
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
-#EXTINF:-1 tvg-id="USBB48000041V" tvg-name="CBS Sports HQ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB48000041V_20260922T055655SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",CBS Sports HQ
-https://jmp2.uk/stvp-USBB48000041V
 #EXTINF:-1 tvg-id="99991645" tvg-name="CBS Sports HQ" tvg-logo="https://image.xumo.com/v1/channels/channel/99991645/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="综合体育",CBS Sports HQ
 https://dai.google.com/linear/hls/event/9Lq0ERvoSR-z9AwvFS-xYA/master.m3u8?imafw_csid=;imafw__fw_h_referer=com.xumo.app&imafw__fw_did=dpid:&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=web.xumo.com&imafw_is_lat=
+#EXTINF:-1 tvg-id="USBB48000041V" tvg-name="CBS Sports HQ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB48000041V_20260922T055655SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",CBS Sports HQ
+https://jmp2.uk/stvp-USBB48000041V
 #EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-name="CBS Sports Golazo Network" tvg-logo="https://i.imgur.com/eMjutHS.png" tvg-country="USA" tvg-language="eng" group-title="足球",CBS Sports Golazo Network
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1 tvg-id="US100000704" tvg-name="CBS Sports Golazo Network" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US100000704_20261120T235917SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",CBS Sports Golazo Network
@@ -98,7 +88,7 @@ https://jmp2.uk/plu-6792c30abc03978b9b8bb832.m3u8
 #EXTINF:-1 tvg-id="US3600003R7" tvg-name="NBA TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600003R7_20261023T182447SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="篮球",NBA TV
 https://jmp2.uk/stvp-US3600003R7
 #EXTINF:-1 tvg-id="99951383" tvg-name="NBA TV" tvg-logo="https://image.xumo.com/v1/channels/channel/99951383/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="篮球",NBA TV
-https://dbrb49pjoymg4.cloudfront.net/10001/99951383/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951383&ads.xumo_streamId=99951383&ads.channelId=99951383&ads.channelName=NBAFASTChannel&ads.caid=NBAFASTChannel&ads.csid=xumo_web_NBAFASTChannel_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4185&ads.xumo_contentName=NBAFASTChannel&ads.xumo_providerId=4185&ads.xumo_providerName=NBAFASTChannel&ads.asnw=&ads.xumo_channelName=NBAFASTChannel&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=59200502-df9c-4129-8b48-e0aa5ef4d0c0&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/10001/99951383/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951383&ads.xumo_streamId=99951383&ads.channelId=99951383&ads.channelName=NBAFASTChannel&ads.caid=NBAFASTChannel&ads.csid=xumo_web_NBAFASTChannel_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4185&ads.xumo_contentName=NBAFASTChannel&ads.xumo_providerId=4185&ads.xumo_providerName=NBAFASTChannel&ads.asnw=&ads.xumo_channelName=NBAFASTChannel&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=7518cc47-e345-48f2-a6af-276a6f805d0c&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="CA36000019W" tvg-name="NBA TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA36000019W_20261023T223904SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="篮球",NBA TV
 https://jmp2.uk/stvp-CA36000019W
 #EXTINF:-1 tvg-id="NFLNetwork.us@SD" tvg-name="NFL Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Network
@@ -109,28 +99,28 @@ https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 #EXTINF:-1 tvg-id="69690bb672db627531285928" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/69690bb672db627531285928/colorLogoPNG_1785250829369.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
 https://jmp2.uk/plu-69690bb672db627531285928.m3u8
+#EXTINF:-1 tvg-id="6a68c47558918556e6078b1d" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a68c47558918556e6078b1d/colorLogoPNG_1785250985851.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
+https://jmp2.uk/plu-6a68c47558918556e6078b1d.m3u8
 #EXTINF:-1 tvg-id="6a68c4f2f107abb1a6e9df7a" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a68c4f2f107abb1a6e9df7a/colorLogoPNG_1785251107268.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
 https://jmp2.uk/plu-6a68c4f2f107abb1a6e9df7a.m3u8
 #EXTINF:-1 tvg-id="6a68c55b75fd5e3828f08d6e" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a68c55b75fd5e3828f08d6e/colorLogoPNG_1785251255335.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
 https://jmp2.uk/plu-6a68c55b75fd5e3828f08d6e.m3u8
-#EXTINF:-1 tvg-id="6a68dc0a75fd5e3828f10b10" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a68dc0a75fd5e3828f10b10/colorLogoPNG_1785257068328.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
-https://jmp2.uk/plu-6a68dc0a75fd5e3828f10b10.m3u8
 #EXTINF:-1 tvg-id="6a68dd013ee9d9664278cfb6" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a68dd013ee9d9664278cfb6/colorLogoPNG_1785257335736.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
 https://jmp2.uk/plu-6a68dd013ee9d9664278cfb6.m3u8
-#EXTINF:-1 tvg-id="6a6a02ae3ee9d966427e62c4" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a6a02ae3ee9d966427e62c4/colorLogoPNG_1785333367393.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
-https://jmp2.uk/plu-6a6a02ae3ee9d966427e62c4.m3u8
 #EXTINF:-1 tvg-id="6a6a02bd93ac783fe20d1bf7" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a6a02bd93ac783fe20d1bf7/colorLogoPNG_1785333415249.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
 https://jmp2.uk/plu-6a6a02bd93ac783fe20d1bf7.m3u8
 #EXTINF:-1 tvg-id="6a6a02ce1b1c90d8bf9556d8" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a6a02ce1b1c90d8bf9556d8/colorLogoPNG_1785333477887.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
 https://jmp2.uk/plu-6a6a02ce1b1c90d8bf9556d8.m3u8
-#EXTINF:-1 tvg-id="6a6a02dc05520fcba93df783" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a6a02dc05520fcba93df783/colorLogoPNG_1785333546555.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
-https://jmp2.uk/plu-6a6a02dc05520fcba93df783.m3u8
 #EXTINF:-1 tvg-id="99991738" tvg-name="NFL Channel" tvg-logo="https://image.xumo.com/v1/channels/channel/99991738/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
-https://c300.play.lura.app/play/v1/live/ZHx8AbT0xVvm1el0epd7vw/master.m3u8?ts=1668459044045&app=Mp8DA1vKVAoO4yHJ0QFZ3w&exp=2299179044&auth=8HJTwR6prnzFjGE2Ki_8pfvwxMRvWtSwRm3R54TN3_w&PlatformChild=&usprivacy=&coppa=0&autoplay=auto&videomute=0&encoder=DC1-XUMO&fwDid=738f7af1-2872-430d-9f04-8a0d38ad6502&tmsid=121705&palnonce=&rdid=738f7af1-2872-430d-9f04-8a0d38ad6502&islat=0&atts=&attmas=&idfv=&screenw=1920&screenh=1080&title=
-#EXTINF:-1 tvg-id="6a68c47558918556e6078b1d" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a68c47558918556e6078b1d/colorLogoPNG_1785250985851.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
-https://jmp2.uk/plu-6a68c47558918556e6078b1d.m3u8
+https://c300.play.lura.app/play/v1/live/ZHx8AbT0xVvm1el0epd7vw/master.m3u8?ts=1668459044045&app=Mp8DA1vKVAoO4yHJ0QFZ3w&exp=2299179044&auth=8HJTwR6prnzFjGE2Ki_8pfvwxMRvWtSwRm3R54TN3_w&PlatformChild=&usprivacy=&coppa=0&autoplay=auto&videomute=0&encoder=DC1-XUMO&fwDid=4ef4b08d-2c7c-428a-8317-293bc7a5cfbd&tmsid=121705&palnonce=&rdid=4ef4b08d-2c7c-428a-8317-293bc7a5cfbd&islat=0&atts=&attmas=&idfv=&screenw=1920&screenh=1080&title=
 #EXTINF:-1 tvg-id="6a68cb5a116cd6d17dba0b95" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a68cb5a116cd6d17dba0b95/colorLogoPNG_1785253726745.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
 https://jmp2.uk/plu-6a68cb5a116cd6d17dba0b95.m3u8
+#EXTINF:-1 tvg-id="6a68dc0a75fd5e3828f10b10" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a68dc0a75fd5e3828f10b10/colorLogoPNG_1785257068328.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
+https://jmp2.uk/plu-6a68dc0a75fd5e3828f10b10.m3u8
+#EXTINF:-1 tvg-id="6a6a02ae3ee9d966427e62c4" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a6a02ae3ee9d966427e62c4/colorLogoPNG_1785333367393.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
+https://jmp2.uk/plu-6a6a02ae3ee9d966427e62c4.m3u8
+#EXTINF:-1 tvg-id="6a6a02dc05520fcba93df783" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a6a02dc05520fcba93df783/colorLogoPNG_1785333546555.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
+https://jmp2.uk/plu-6a6a02dc05520fcba93df783.m3u8
 #EXTINF:-1 tvg-id="US2600007WJ" tvg-name="NFL Channel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600007WJ_20261120T235948SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="橄榄球",NFL Channel
 https://jmp2.uk/stvp-US2600007WJ
 #EXTINF:-1 tvg-id="MLB.us@SD" tvg-name="MLB Channel" tvg-logo="https://i.imgur.com/ym3su2J.png" tvg-country="USA" tvg-language="eng" group-title="棒球",MLB Channel
@@ -155,36 +145,36 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlint
 https://tennischannelintl-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="6627621d56fc840008e47c90" tvg-name="Tennis Channel" tvg-logo="https://images.pluto.tv/channels/6627621d56fc840008e47c90/colorLogoPNG_1756973184696.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
 https://jmp2.uk/plu-6627621d56fc840008e47c90.m3u8
-#EXTINF:-1 tvg-id="6870c97b759366af055fe371" tvg-name="Tennis Channel" tvg-logo="https://images.pluto.tv/channels/6870c97b759366af055fe371/colorLogoPNG_1756969580463.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
-https://jmp2.uk/plu-6870c97b759366af055fe371.m3u8
-#EXTINF:-1 tvg-id="6a43ab7bfd93e35b5dadb67e" tvg-name="Tennis Channel" tvg-logo="https://images.pluto.tv/channels/6a43ab7bfd93e35b5dadb67e/colorLogoPNG_1782819767954.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
-https://jmp2.uk/plu-6a43ab7bfd93e35b5dadb67e.m3u8
-#EXTINF:-1 tvg-id="6a43c8e19d516ba88f728627" tvg-name="Tennis Channel" tvg-logo="https://images.pluto.tv/channels/6a43c8e19d516ba88f728627/colorLogoPNG_1782827298629.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
-https://jmp2.uk/plu-6a43c8e19d516ba88f728627.m3u8
 #EXTINF:-1 tvg-id="ATBA2200008XN" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA2200008XN_20251125T100519SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
 https://jmp2.uk/stvp-ATBA2200008XN
 #EXTINF:-1 tvg-id="CHBA22000080G" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA22000080G_20251125T102207SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
 https://jmp2.uk/stvp-CHBA22000080G
+#EXTINF:-1 tvg-id="DK2900001H1" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2900001H1_20260622T063325SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
+https://jmp2.uk/stvp-DK2900001H1
 #EXTINF:-1 tvg-id="NLBB1600006X2" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB1600006X2_20250114T081218SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
 https://jmp2.uk/stvp-NLBB1600006X2
 #EXTINF:-1 tvg-id="NO290000193" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO290000193_20260127T040524SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
 https://jmp2.uk/stvp-NO290000193
-#EXTINF:-1 tvg-id="SE2900001QS" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE2900001QS_20260127T040607SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
-https://jmp2.uk/stvp-SE2900001QS
 #EXTINF:-1 tvg-id="99951389" tvg-name="Tennis Channel" tvg-logo="https://image.xumo.com/v1/channels/channel/99951389/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
-https://dbrb49pjoymg4.cloudfront.net/10001/99951389/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951389&ads.xumo_streamId=99951389&ads.channelId=99951389&ads.channelName=SinclairTennisChannelT2&ads.caid=SinclairTennisChannelT2&ads.csid=xumo_web_SinclairTennisChannelT2_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4197&ads.xumo_contentName=SinclairTennisChannelT2&ads.xumo_providerId=4197&ads.xumo_providerName=SinclairTennisChannelT2&ads.asnw=&ads.xumo_channelName=SinclairTennisChannelT2&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=e5600c0d-9fb2-4e39-bd5a-a4bae7dadb5f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/10001/99951389/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951389&ads.xumo_streamId=99951389&ads.channelId=99951389&ads.channelName=SinclairTennisChannelT2&ads.caid=SinclairTennisChannelT2&ads.csid=xumo_web_SinclairTennisChannelT2_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4197&ads.xumo_contentName=SinclairTennisChannelT2&ads.xumo_providerId=4197&ads.xumo_providerName=SinclairTennisChannelT2&ads.asnw=&ads.xumo_channelName=SinclairTennisChannelT2&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=1c80caee-e18f-4f9e-9ddc-e6d5d27b8e9a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="6870c9333ffa5e0c914e9205" tvg-name="Tennis Channel" tvg-logo="https://images.pluto.tv/channels/6870c9333ffa5e0c914e9205/colorLogoPNG_1756709434849.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
 https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8
+#EXTINF:-1 tvg-id="6870c97b759366af055fe371" tvg-name="Tennis Channel" tvg-logo="https://images.pluto.tv/channels/6870c97b759366af055fe371/colorLogoPNG_1756969580463.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
+https://jmp2.uk/plu-6870c97b759366af055fe371.m3u8
 #EXTINF:-1 tvg-id="6870c9ca759366af055fe891" tvg-name="Tennis Channel" tvg-logo="https://images.pluto.tv/channels/6870c9ca759366af055fe891/colorLogoPNG_1756971817950.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
 https://jmp2.uk/plu-6870c9ca759366af055fe891.m3u8
-#EXTINF:-1 tvg-id="DK2900001H1" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2900001H1_20260622T063325SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
-https://jmp2.uk/stvp-DK2900001H1
+#EXTINF:-1 tvg-id="6a43ab7bfd93e35b5dadb67e" tvg-name="Tennis Channel" tvg-logo="https://images.pluto.tv/channels/6a43ab7bfd93e35b5dadb67e/colorLogoPNG_1782819767954.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
+https://jmp2.uk/plu-6a43ab7bfd93e35b5dadb67e.m3u8
+#EXTINF:-1 tvg-id="6a43c8e19d516ba88f728627" tvg-name="Tennis Channel" tvg-logo="https://images.pluto.tv/channels/6a43c8e19d516ba88f728627/colorLogoPNG_1782827298629.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
+https://jmp2.uk/plu-6a43c8e19d516ba88f728627.m3u8
 #EXTINF:-1 tvg-id="ESBD2600001ME" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2600001ME_20250923T011606SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
 https://jmp2.uk/stvp-ESBD2600001ME
 #EXTINF:-1 tvg-id="FR5000002SW" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR5000002SW_20260915T041512SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
 https://jmp2.uk/stvp-FR5000002SW
 #EXTINF:-1 tvg-id="GBBA33000529G" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA33000529G_20260113T032555SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
 https://jmp2.uk/stvp-GBBA33000529G
+#EXTINF:-1 tvg-id="SE2900001QS" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE2900001QS_20260127T040607SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",Tennis Channel
+https://jmp2.uk/stvp-SE2900001QS
 #EXTINF:-1 tvg-id="DEBA2200008NL" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA2200008NL_20251125T102245SQUARE.png" tvg-country="USA" tvg-language="deu" group-title="网球",Tennis Channel
 https://jmp2.uk/stvp-DEBA2200008NL
 #EXTINF:-1 tvg-id="FI2900001YQ" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2900001YQ_20260127T040203SQUARE.png" tvg-country="Finland" tvg-language="fin" group-title="网球",Tennis Channel
@@ -205,14 +195,14 @@ https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
 https://bein-xtra-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",beIN SPORTS XTRA
 https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8
+#EXTINF:-1 tvg-id="CABA8000043F" tvg-name="beIN SPORTS XTRA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABA8000043F_20260421T140211SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",beIN SPORTS XTRA
+https://jmp2.uk/stvp-CABA8000043F
 #EXTINF:-1 tvg-id="USAJ4300001Q7" tvg-name="beIN SPORTS XTRA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ4300001Q7_20241105T024240SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",beIN SPORTS XTRA
 https://jmp2.uk/stvp-USAJ4300001Q7
 #EXTINF:-1 tvg-id="99991387" tvg-name="beIN SPORTS XTRA" tvg-logo="https://image.xumo.com/v1/channels/channel/99991387/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="综合体育",beIN SPORTS XTRA
-https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=c81f61e3-5559-4c24-ace2-b0a98eb06c1b&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
+https://dbrb49pjoymg4.cloudfront.net/10001/99991387/hls/playlist.m3u8?ads.xumo_channelId=99991387&ads.xumo_streamId=99991387&ads.channelId=99991387&ads.channelName=beINSports_us&ads.xumo_channelName=beINSports&ads.caid=beINSports&ads.csid=xumo_web_beINSports_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0&ads.xumo_contentId=1832&ads.xumo_contentName=beINSports&ads.xumo_providerId=1832&ads.xumo_providerName=beINSports&ads._fw_ifa_type=&ads._fw_did=8d0e4ceb-c2aa-43e9-8146-20fe3ef1fae0&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
 #EXTINF:-1 tvg-id="AUBD18000145F" tvg-name="beIN SPORTS XTRA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBD18000145F_20260812T044029SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",beIN SPORTS XTRA
 https://jmp2.uk/stvp-AUBD18000145F
-#EXTINF:-1 tvg-id="CABA8000043F" tvg-name="beIN SPORTS XTRA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABA8000043F_20260421T140211SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",beIN SPORTS XTRA
-https://jmp2.uk/stvp-CABA8000043F
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-name="beIN SPORTS XTRA" tvg-logo="https://i.imgur.com/V562tpO.png" tvg-country="USA" tvg-language="spa" group-title="综合体育",beIN SPORTS XTRA
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-name="beIN SPORTS XTRA" tvg-logo="https://i.imgur.com/V562tpO.png" tvg-country="USA" tvg-language="spa" group-title="综合体育",beIN SPORTS XTRA
@@ -220,22 +210,30 @@ https://bein-esp-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="US2700004DX" tvg-name="beIN SPORTS XTRA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2700004DX_20260421T142008SQUARE.png" tvg-country="USA" tvg-language="spa" group-title="综合体育",beIN SPORTS XTRA
 https://jmp2.uk/stvp-US2700004DX
 #EXTINF:-1 tvg-id="99991785" tvg-name="beIN SPORTS XTRA" tvg-logo="https://image.xumo.com/v1/channels/channel/99991785/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="spa" group-title="综合体育",beIN SPORTS XTRA
-https://d10xbgdha1yz8s.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785&ads._fw_ifa_type=&ads._fw_did=d90c283a-f2e8-4e65-aa40-808c4ef1c10a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=BeInSportsESP&ads.csid=xumo_web_BeInSportsESP_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2642&ads.xumo_contentName=BeInSportsESP&ads.xumo_providerId=2642&ads.xumo_providerName=BeInSportsESP&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991785&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+https://d10xbgdha1yz8s.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785&ads._fw_ifa_type=&ads._fw_did=a3e16afc-429c-450e-b848-6974fbaecf1e&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=BeInSportsESP&ads.csid=xumo_web_BeInSportsESP_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2642&ads.xumo_contentName=BeInSportsESP&ads.xumo_providerId=2642&ads.xumo_providerName=BeInSportsESP&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991785&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 #EXTINF:-1 tvg-id="SkySportF1.de@SD" tvg-name="Sky Sport F1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/960px-Sky_Sport_F1_-_Logo_2020.svg.png" tvg-country="Germany" tvg-language="deu" group-title="赛车",Sky Sport F1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/51/index.m3u8
 #EXTINF:-1 tvg-id="SkySportGolf.de@SD" tvg-name="Sky Sport Golf" tvg-logo="https://i.imgur.com/nhhbHvs.png" tvg-country="Germany" tvg-language="deu" group-title="高尔夫",Sky Sport Golf
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/56/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsNews.uk@SD" tvg-name="Sky Sports News" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png" tvg-country="UK" tvg-language="eng" group-title="综合体育",Sky Sports News
+http://15.204.22.117/stream/1530/index.m3u8
 #EXTINF:-1 tvg-id="SkySportNews.de@SD" tvg-name="Sky Sport News" tvg-logo="https://upload.wikimedia.org/wikipedia/de/thumb/c/cc/Sky_Sport_News_2020.svg/960px-Sky_Sport_News_2020.svg.png" tvg-country="Germany" tvg-language="deu" group-title="综合体育",Sky Sport News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/49/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsF1.uk@SD" tvg-name="Sky Sports F1" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png" tvg-country="UK" tvg-language="eng" group-title="赛车",Sky Sports F1
+http://15.204.22.117/stream/840/index.m3u8
 #EXTINF:-1 tvg-id="SkySportTennis.de@SD" tvg-name="Sky Sport Tennis" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" tvg-country="Germany" tvg-language="deu" group-title="网球",Sky Sport Tennis
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/55/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsFootball.uk@SD" tvg-name="Sky Sports Football" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png" tvg-country="UK" tvg-language="eng" group-title="足球",Sky Sports Football
+http://15.204.22.117/stream/837/index.m3u8
 #EXTINF:-1 tvg-id="SkySportMix.de@SD" tvg-name="Sky Sport Mix" tvg-logo="https://i.imgur.com/erx02nr.png" tvg-country="Germany" tvg-language="deu" group-title="综合体育",Sky Sport Mix
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/53/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsCricket.uk@SD" tvg-name="Sky Sports Cricket" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" tvg-country="UK" tvg-language="eng" group-title="板球",Sky Sports Cricket
+http://15.204.22.117/stream/838/index.m3u8
 #EXTINF:-1 tvg-id="SkySportTopEvent.de@SD" tvg-name="Sky Sport Top Event" tvg-logo="https://i.imgur.com/kQ6cVNx.png" tvg-country="Germany" tvg-language="deu" group-title="综合体育",Sky Sport Top Event
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/50/index.m3u8
@@ -245,10 +243,20 @@ http://200.115.120.1:8000/play/ca82266/index.m3u8
 https://jmp2.uk/stvp-GB2700012HS
 #EXTINF:-1 tvg-id="GB2700013Y7" tvg-name="Sky Sports Stories" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2700013Y7_20260317T034220SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",Sky Sports Stories
 https://jmp2.uk/stvp-GB2700013Y7
-#EXTINF:-1 tvg-id="TNTSportsPremium.cl@HD" tvg-name="TNT Sports" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="Chile" tvg-language="spa" group-title="综合体育",TNT Sports
-https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsNFL.uk@SD" tvg-name="Sky Sports NFL" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png" tvg-country="UK" tvg-language="eng" group-title="橄榄球",Sky Sports NFL
+http://15.204.22.117/stream/843/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports2.uk@SD" tvg-name="TNT Sports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true" tvg-country="UK" tvg-language="eng" group-title="综合体育",TNT Sports
+http://57.128.184.116/stream/730/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports3.uk@SD" tvg-name="TNT Sports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true" tvg-country="UK" tvg-language="eng" group-title="综合体育",TNT Sports
+http://57.128.184.116/stream/731/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports4.uk@SD" tvg-name="TNT Sports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true" tvg-country="UK" tvg-language="eng" group-title="综合体育",TNT Sports
+http://57.128.184.116/stream/732/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports1.uk@SD" tvg-name="TNT Sports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true" tvg-country="UK" tvg-language="eng" group-title="综合体育",TNT Sports
+http://57.128.184.116:80/stream/729/index.m3u8
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="Chile" tvg-language="spa" group-title="综合体育",TNT Sports
 http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl@HD" tvg-name="TNT Sports" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="Chile" tvg-language="spa" group-title="综合体育",TNT Sports
+https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
 #EXTINF:-1 tvg-id="TNTSports.cl@SD" tvg-name="TNT Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" tvg-country="Chile" tvg-language="spa" group-title="综合体育",TNT Sports
 http://205.235.6.29:8000/play/a0xa/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@UK" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="UK" tvg-language="eng" group-title="综合体育",Eurosport 2
@@ -257,10 +265,10 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@Russia" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="France" tvg-language="fra" group-title="综合体育",Eurosport 2
 https://s7.iptv-24.net/1452/playlist.m3u8
-#EXTINF:-1 tvg-id="Eurosport2.fr@Hungary" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="France" tvg-language="fra" group-title="综合体育",Eurosport 2
-http://88.212.7.14/live/esp2_hun/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@Bulgaria" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="France" tvg-language="fra" group-title="综合体育",Eurosport 2
 http://213.91.179.28:8000/play/a04b
+#EXTINF:-1 tvg-id="Eurosport2.fr@Hungary" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="France" tvg-language="fra" group-title="综合体育",Eurosport 2
+http://88.212.7.14/live/esp2_hun/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@Romania" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="France" tvg-language="fra" group-title="综合体育",Eurosport 2
 http://89.44.231.73:7000/eurosport2
 #EXTINF:-1 tvg-id="Eurosport2.fr@Italy" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="Italy" tvg-language="ita" group-title="综合体育",Eurosport 2
@@ -299,16 +307,16 @@ https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 https://jmp2.uk/plu-649b6898f2ec0000081a9460.m3u8
 #EXTINF:-1 tvg-id="65b14aae0cb1a100087a216e" tvg-name="DAZN Ringside" tvg-logo="https://images.pluto.tv/channels/65b14aae0cb1a100087a216e/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Ringside
 https://jmp2.uk/plu-65b14aae0cb1a100087a216e.m3u8
-#EXTINF:-1 tvg-id="DK1700001XE" tvg-name="DAZN Ringside" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK1700001XE_20260609T042654SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Ringside
-https://jmp2.uk/stvp-DK1700001XE
 #EXTINF:-1 tvg-id="GBBD30000038U" tvg-name="DAZN Ringside" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD30000038U_20260421T123903SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Ringside
 https://jmp2.uk/stvp-GBBD30000038U
-#EXTINF:-1 tvg-id="NL1700004VT" tvg-name="DAZN Ringside" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1700004VT_20260609T044831SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Ringside
-https://jmp2.uk/stvp-NL1700004VT
 #EXTINF:-1 tvg-id="NO1700001CI" tvg-name="DAZN Ringside" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO1700001CI_20260609T045040SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Ringside
 https://jmp2.uk/stvp-NO1700001CI
 #EXTINF:-1 tvg-id="SE1700005T8" tvg-name="DAZN Ringside" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE1700005T8_20260609T045329SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Ringside
 https://jmp2.uk/stvp-SE1700005T8
+#EXTINF:-1 tvg-id="DK1700001XE" tvg-name="DAZN Ringside" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK1700001XE_20260609T042654SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Ringside
+https://jmp2.uk/stvp-DK1700001XE
+#EXTINF:-1 tvg-id="NL1700004VT" tvg-name="DAZN Ringside" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1700004VT_20260609T044831SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Ringside
+https://jmp2.uk/stvp-NL1700004VT
 #EXTINF:-1 tvg-id="FI1700001E3" tvg-name="DAZN Ringside" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI1700001E3_20260609T043130SQUARE.png" tvg-country="Finland" tvg-language="fin" group-title="格斗",DAZN Ringside
 https://jmp2.uk/stvp-FI1700001E3
 #EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de@DACH" tvg-name="DAZN Darts" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" tvg-country="Germany" tvg-language="deu" group-title="其他体育",DAZN Darts
@@ -319,11 +327,11 @@ https://jmp2.uk/stvp-ATBC4700001JX
 https://jmp2.uk/stvp-DEBC470000128
 #EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de@DACH" tvg-name="DAZN Heldinnen" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png" tvg-country="Germany" tvg-language="deu" group-title="格斗",DAZN Heldinnen
 https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
-#EXTINF:-1 tvg-id="ATBD700001VF" tvg-name="DAZN Rise" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD700001VF_20260421T123448SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Rise
-https://jmp2.uk/stvp-ATBD700001VF
 #EXTINF:-1 tvg-id="DEBD700001C5" tvg-name="DAZN Rise" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD700001C5_20260421T123614SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Rise
 https://jmp2.uk/stvp-DEBD700001C5
-#EXTINF:-1 tvg-id="ONSports.vn@HD" tvg-name="ON Sport" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png" group-title="综合体育",ON Sport
+#EXTINF:-1 tvg-id="ATBD700001VF" tvg-name="DAZN Rise" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD700001VF_20260421T123448SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",DAZN Rise
+https://jmp2.uk/stvp-ATBD700001VF
+#EXTINF:-1 tvg-id="ONSports.vn@HD" tvg-name="ON Sport" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports%20HD.png" group-title="综合体育",ON Sport
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="ONSportsPlus.vn@SD" tvg-name="ON Sport+" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/On%20Sports%2B.png" group-title="综合体育",ON Sport+
 http://antm.dynu.net:14285/rtp/232.84.1.220:9294
@@ -359,24 +367,20 @@ https://amg01269-amg01269c1-firetv-us-5377.playouts.now.amagi.tv/playlist.m3u8
 https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-name="Willow" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" tvg-country="USA" tvg-language="eng" group-title="板球",Willow
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
-#EXTINF:-1 tvg-id="6972546cc62833833a187f50" tvg-name="Willow" tvg-logo="https://images.pluto.tv/channels/6972546cc62833833a187f50/colorLogoPNG_1770648792020.png" tvg-country="USA" tvg-language="eng" group-title="板球",Willow
-https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 #EXTINF:-1 tvg-id="US20000131M" tvg-name="Willow" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US20000131M_20260421T143224SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="板球",Willow
 https://jmp2.uk/stvp-US20000131M
 #EXTINF:-1 tvg-id="99951406" tvg-name="Willow" tvg-logo="https://image.xumo.com/v1/channels/channel/99951406/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="板球",Willow
-https://dbrb49pjoymg4.cloudfront.net/10001/99951406/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951406&ads.xumo_streamId=99951406&ads.channelId=99951406&ads.channelName=TimesInternetWillowPlus&ads.caid=TimesInternetWillowPlus&ads.csid=xumo_web_TimesInternetWillowPlus_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4219&ads.xumo_contentName=TimesInternetWillowPlus&ads.xumo_providerId=4219&ads.xumo_providerName=TimesInternetWillowPlus&ads.asnw=&ads.xumo_channelName=TimesInternetWillowPlus&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=c20dd1c7-79f9-4b57-b13e-c50cc831bf4f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/10001/99951406/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951406&ads.xumo_streamId=99951406&ads.channelId=99951406&ads.channelName=TimesInternetWillowPlus&ads.caid=TimesInternetWillowPlus&ads.csid=xumo_web_TimesInternetWillowPlus_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4219&ads.xumo_contentName=TimesInternetWillowPlus&ads.xumo_providerId=4219&ads.xumo_providerName=TimesInternetWillowPlus&ads.asnw=&ads.xumo_channelName=TimesInternetWillowPlus&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=71e42156-1647-4492-9e66-177c927e4619&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="6972546cc62833833a187f50" tvg-name="Willow" tvg-logo="https://images.pluto.tv/channels/6972546cc62833833a187f50/colorLogoPNG_1770648792020.png" tvg-country="USA" tvg-language="eng" group-title="板球",Willow
+https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 #EXTINF:-1 tvg-id="CA20000016D" tvg-name="Willow" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA20000016D_20260112T181659SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="板球",Willow
 https://jmp2.uk/stvp-CA20000016D
-#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="hin" group-title="综合体育",DD Sports
+#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png" tvg-country="India" tvg-language="hin" group-title="综合体育",DD Sports
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 tvg-id="DDSports.in@SD" tvg-name="DD Sports" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="hin" group-title="综合体育",DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD" tvg-name="Ten Sports Pakistan" tvg-logo="https://i.imgur.com/7qS6TcE.png" tvg-country="Pakistan" tvg-language="urd" group-title="板球",Ten Sports Pakistan
 https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-id="SporTV2.br@SD" tvg-name="SporTV 2" tvg-logo="https://i.imgur.com/pBiUnb2.png" tvg-country="Brazil" tvg-language="por" group-title="综合体育",SporTV 2
-http://195.178.110.110/sportv2/index.m3u8
-#EXTINF:-1 tvg-id="SporTV3.br@SD" tvg-name="SporTV 3" tvg-logo="https://i.imgur.com/mWOR8pi.png" tvg-country="Brazil" tvg-language="por" group-title="综合体育",SporTV 3
-http://195.178.110.110/sportv3/index.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-name="TyC Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" tvg-country="Argentina" tvg-language="spa" group-title="综合体育",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="TyCSportsUSA.ar@SD" tvg-name="TyC Sports USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",TyC Sports USA
@@ -385,10 +389,10 @@ http://45.170.130.224:8000/play/a020/index.m3u8
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 #EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-name="Win+" tvg-logo="https://i.imgur.com/0UN87vB.png" tvg-country="Colombia" tvg-language="spa" group-title="足球",Win+
 http://190.61.42.218:9000/play/a01s/index.m3u8
-#EXTINF:-1 tvg-id="6320d2755e54db000783fd87" tvg-name="Claro Sports" tvg-logo="https://images.pluto.tv/channels/6320d2755e54db000783fd87/colorLogoPNG_1791496367503.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",Claro Sports
-https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="MX3400005F8" tvg-name="Claro Sports" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX3400005F8_20260915T035406SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",Claro Sports
 https://jmp2.uk/stvp-MX3400005F8
+#EXTINF:-1 tvg-id="6320d2755e54db000783fd87" tvg-name="Claro Sports" tvg-logo="https://images.pluto.tv/channels/6320d2755e54db000783fd87/colorLogoPNG_1791496367503.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",Claro Sports
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports" tvg-logo="https://i.imgur.com/n0kd17r.png" tvg-country="Mexico" tvg-language="spa" group-title="综合体育",Claro Sports
 http://45.171.64.30:6060/play/a00w/index.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK" tvg-language="eng" group-title="足球",FIFA+
@@ -407,16 +411,24 @@ https://ba3e2e93.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="63d91d2560bc8f0008a225e4" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/63d91d2560bc8f0008a225e4/colorLogoPNG_1750064962067.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/plu-63d91d2560bc8f0008a225e4.m3u8
+#EXTINF:-1 tvg-id="660c29b5aec9680008f5b4a4" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660c29b5aec9680008f5b4a4/colorLogoPNG_1750064928408.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
+https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
+#EXTINF:-1 tvg-id="ATBA3300007PT" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300007PT_20250513T005116SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
+https://jmp2.uk/stvp-ATBA3300007PT
+#EXTINF:-1 tvg-id="USBD12000255B" tvg-name="FIFA+" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD12000255B_20260714T040800SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
+https://jmp2.uk/stvp-USBD12000255B
+#EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" tvg-country="UK" tvg-language="eng" group-title="足球",FIFA+
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/66997e8d3a4ad20008e50be9/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjEyM2YzNzMxLTExMGMtNGViYS05Y2I0LTFhZTY0NWExNTAxZiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJlY2ViODI0MC0wNTU3LTExZjItODc5Ny1jMjZhZjZjODkyMWEiLCJjbGllbnRJUCI6IjE3Ny4xOTIuMjU1LjM4IiwiY2l0eSI6IlJpbyBEZSBKYW5laXJvIiwicG9zdGFsQ29kZSI6IjIxNTQ1LTI3MCIsImNvdW50cnkiOiJCUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiQlIiLCJkZXZpY2VMYXQiOi0yMi44NDAwMDAxNTI1ODc4OSwiZGV2aWNlTG9uIjotNDMuMzQwMDAwMTUyNTg3ODksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiJjM2U4NDNiOS00YzdhLTQ2ZmYtODNlNC1iYWZiYmMwOTRjMjIiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9TYW9fUGF1bG8iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiYzNlODQzYjktNGM3YS00NmZmLTgzZTQtYmFmYmJjMDk0YzIyIiwiZndWY0lEMkNvcHBhIjoiYzNlODQzYjktNGM3YS00NmZmLTgzZTQtYmFmYmJjMDk0YzIyIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiJjM2U4NDNiOS00YzdhLTQ2ZmYtODNlNC1iYWZiYmMwOTRjMjIiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDIzLDEwMDAwLDEwMDA5LDEwMDEzLDEwMDE0LDEwMDE2LDEwMDIwLDEwMDE1LDEwMDIxLDEwMDIyIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NzQ4NTU5NzA1LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6QlI6WXpObE9EUXpZamt0TkdNM1lTMDBObVptTFRnelpUUXRZbUZtWW1Kak1EazBZekl5IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODgzNDk1OSwiaWF0IjoxNzk4NzQ4NTU5LCJqdGkiOiJlZWIwM2E0YS0zNzM3LTRhOTctODUzZi0xMjQ3MjY0MjNjM2QifQ.tH5V780hsDitRGhO07zkyvtQr-opXACDZZMYU9Mfut8&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="660bfc032433010008def35a" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660bfc032433010008def35a/colorLogoPNG_1750064741845.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/plu-660bfc032433010008def35a.m3u8
 #EXTINF:-1 tvg-id="660bfc4424e1d000085b5f93" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660bfc4424e1d000085b5f93/colorLogoPNG_1750064819565.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/plu-660bfc4424e1d000085b5f93.m3u8
+#EXTINF:-1 tvg-id="660bfc7b2433010008def3e3" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660bfc7b2433010008def3e3/colorLogoPNG_1750064634195.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
+https://jmp2.uk/plu-660bfc7b2433010008def3e3.m3u8
 #EXTINF:-1 tvg-id="660bfca524e1d000085b6007" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660bfca524e1d000085b6007/colorLogoPNG_1750064601434.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/plu-660bfca524e1d000085b6007.m3u8
 #EXTINF:-1 tvg-id="660bfcd07bcd860008796ae8" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660bfcd07bcd860008796ae8/colorLogoPNG_1750064568643.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/plu-660bfcd07bcd860008796ae8.m3u8
-#EXTINF:-1 tvg-id="660c29b5aec9680008f5b4a4" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660c29b5aec9680008f5b4a4/colorLogoPNG_1750064928408.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
-https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
 #EXTINF:-1 tvg-id="660c29f80cd4630008f1547c" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660c29f80cd4630008f1547c/colorLogoPNG_1750064805891.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/plu-660c29f80cd4630008f1547c.m3u8
 #EXTINF:-1 tvg-id="660c2a2d2433010008df7e92" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660c2a2d2433010008df7e92/colorLogoPNG_1750065042129.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
@@ -425,20 +437,10 @@ https://jmp2.uk/plu-660c2a2d2433010008df7e92.m3u8
 https://jmp2.uk/plu-66997d18a1b69e00082ee85f.m3u8
 #EXTINF:-1 tvg-id="66997e8d3a4ad20008e50be9" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/66997e8d3a4ad20008e50be9/colorLogoPNG_1749841306387.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/plu-66997e8d3a4ad20008e50be9.m3u8
-#EXTINF:-1 tvg-id="ATBA3300007PT" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300007PT_20250513T005116SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
-https://jmp2.uk/stvp-ATBA3300007PT
-#EXTINF:-1 tvg-id="BRBA38000392T" tvg-name="FIFA+" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA38000392T_20260429T005945SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
-https://jmp2.uk/stvp-BRBA38000392T
-#EXTINF:-1 tvg-id="GB3800009F0" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3800009F0_20251028T010335SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
-https://jmp2.uk/stvp-GB3800009F0
-#EXTINF:-1 tvg-id="USBD12000255B" tvg-name="FIFA+" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD12000255B_20260714T040800SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
-https://jmp2.uk/stvp-USBD12000255B
-#EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" tvg-country="UK" tvg-language="eng" group-title="足球",FIFA+
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/66997e8d3a4ad20008e50be9/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI4OWJiZGI4My0wNGUyLTExZjItOWQyYy05MjcxNDM4ZDgxMDEiLCJjbGllbnRJUCI6IjE3Ny4xOTIuMjU1LjM4IiwiY2l0eSI6IlJpbyBEZSBKYW5laXJvIiwicG9zdGFsQ29kZSI6IjIxNTQ1LTI3MCIsImNvdW50cnkiOiJCUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiQlIiLCJkZXZpY2VMYXQiOi0yMi44NDAwMDAxNTI1ODc4OSwiZGV2aWNlTG9uIjotNDMuMzQwMDAwMTUyNTg3ODksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiI5OTFjZjk3OS0zZDdmLTQ4N2ItYmQ0ZC0zZjRkMTc2MmI0ZWYiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9TYW9fUGF1bG8iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiOTkxY2Y5NzktM2Q3Zi00ODdiLWJkNGQtM2Y0ZDE3NjJiNGVmIiwiZndWY0lEMkNvcHBhIjoiOTkxY2Y5NzktM2Q3Zi00ODdiLWJkNGQtM2Y0ZDE3NjJiNGVmIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiI5OTFjZjk3OS0zZDdmLTQ4N2ItYmQ0ZC0zZjRkMTc2MmI0ZWYiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5LDEwMDE0LDEwMDE2LDEwMDE1LDEwMDIwLDEwMDIxLDEwMDIyLDEwMDEzLDEwMDIzIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4Njk4MTQyMTgxLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6QlI6T1RreFkyWTVOemt0TTJRM1ppMDBPRGRpTFdKa05HUXRNMlkwWkRFM05qSmlOR1ZtIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODc4NDU0MiwiaWF0IjoxNzk4Njk4MTQyLCJqdGkiOiJlYTRlNjMxMS0wOTgxLTQ1ODItYWI3Yi1lYjIwNWRiZTkyNGMifQ.wsoPQelTQG4HWT2mTPlAL75iURBDZaAnSH3uUdH_G5U&includeExtendedEvents=true
-#EXTINF:-1 tvg-id="660bfc7b2433010008def3e3" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660bfc7b2433010008def3e3/colorLogoPNG_1750064634195.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
-https://jmp2.uk/plu-660bfc7b2433010008def3e3.m3u8
 #EXTINF:-1 tvg-id="AU200043RD" tvg-name="FIFA+" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU200043RD_20260812T040740SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/stvp-AU200043RD
+#EXTINF:-1 tvg-id="BRBA38000392T" tvg-name="FIFA+" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA38000392T_20260429T005945SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
+https://jmp2.uk/stvp-BRBA38000392T
 #EXTINF:-1 tvg-id="CABD1200008JG" tvg-name="FIFA+" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200008JG_20260714T041029SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/stvp-CABD1200008JG
 #EXTINF:-1 tvg-id="CHBA3300010UC" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300010UC_20250909T014556SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
@@ -451,6 +453,8 @@ https://jmp2.uk/stvp-DKBD1000003K2
 https://jmp2.uk/stvp-ESBC2700009B4
 #EXTINF:-1 tvg-id="FRBA3300037Y7" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA3300037Y7_20251028T011417SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/stvp-FRBA3300037Y7
+#EXTINF:-1 tvg-id="GB3800009F0" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3800009F0_20251028T010335SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
+https://jmp2.uk/stvp-GB3800009F0
 #EXTINF:-1 tvg-id="GBBD1100008YW" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1100008YW_20260609T043659SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
 https://jmp2.uk/stvp-GBBD1100008YW
 #EXTINF:-1 tvg-id="IN270000230" tvg-name="FIFA+" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN270000230_20260722T004243SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="足球",FIFA+
@@ -504,7 +508,7 @@ https://jmp2.uk/stvp-US600011Q2
 #EXTINF:-1 tvg-id="US3500007C4" tvg-name="MotoGP Channel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3500007C4_20260421T143306SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="赛车",MotoGP Channel
 https://jmp2.uk/stvp-US3500007C4
 #EXTINF:-1 tvg-id="99951413" tvg-name="NASCAR Channel" tvg-logo="https://image.xumo.com/v1/channels/channel/99951413/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="赛车",NASCAR Channel
-https://dbrb49pjoymg4.cloudfront.net/10001/99951413/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951413&ads.xumo_streamId=99951413&ads.channelId=99951413&ads.channelName=TheNASCARChannel&ads.caid=TheNASCARChannel&ads.csid=xumo_web_TheNASCARChannel_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4228&ads.xumo_contentName=TheNASCARChannel&ads.xumo_providerId=4228&ads.xumo_providerName=TheNASCARChannel&ads.asnw=&ads.xumo_channelName=TheNASCARChannel&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=acc266c0-1ec8-406a-8f56-d9931dd2bef2&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/10001/99951413/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951413&ads.xumo_streamId=99951413&ads.channelId=99951413&ads.channelName=TheNASCARChannel&ads.caid=TheNASCARChannel&ads.csid=xumo_web_TheNASCARChannel_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4228&ads.xumo_contentName=TheNASCARChannel&ads.xumo_providerId=4228&ads.xumo_providerName=TheNASCARChannel&ads.asnw=&ads.xumo_channelName=TheNASCARChannel&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=c06bc494-9bb0-4051-b3fc-3e186e294a47&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="CA700002VS" tvg-name="NASCAR Channel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA700002VS_20250523T235632SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="赛车",NASCAR Channel
 https://jmp2.uk/stvp-CA700002VS
 #EXTINF:-1 tvg-id="US700021SM" tvg-name="NASCAR Channel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700021SM_20250505T232701SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="赛车",NASCAR Channel
@@ -537,30 +541,30 @@ https://76b17ec8b2424026b8e1523836cc90e7.mediatailor.us-west-2.amazonaws.com/v1/
 https://d1hlbgn3fph0cz.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@UK" tvg-name="Red Bull TV" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" tvg-country="UK" tvg-language="eng" group-title="其他体育",Red Bull TV
 https://e7c8f7d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVi0xX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="5e7cb84a172a0f0007da69e4" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
-https://jmp2.uk/plu-5e7cb84a172a0f0007da69e4.m3u8
 #EXTINF:-1 tvg-id="67813f3162bf016db944c9ab" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/67813f3162bf016db944c9ab/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
 https://jmp2.uk/plu-67813f3162bf016db944c9ab.m3u8
-#EXTINF:-1 tvg-id="BE200002QI" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE200002QI_20250114T115634SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
-https://jmp2.uk/stvp-BE200002QI
-#EXTINF:-1 tvg-id="BR300025F5" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR300025F5_20260128T010123SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
-https://jmp2.uk/stvp-BR300025F5
-#EXTINF:-1 tvg-id="DEBC2300001EU" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC2300001EU_20260127T100114SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
-https://jmp2.uk/stvp-DEBC2300001EU
-#EXTINF:-1 tvg-id="ES3800001V1" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3800001V1_20260113T032331SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
-https://jmp2.uk/stvp-ES3800001V1
-#EXTINF:-1 tvg-id="FR1700004PK" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1700004PK_20260818T050835SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
-https://jmp2.uk/stvp-FR1700004PK
 #EXTINF:-1 tvg-id="67813f893886aa863497733d" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/67813f893886aa863497733d/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
 https://jmp2.uk/plu-67813f893886aa863497733d.m3u8
+#EXTINF:-1 tvg-id="DEBC2300001EU" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC2300001EU_20260127T100114SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
+https://jmp2.uk/stvp-DEBC2300001EU
+#EXTINF:-1 tvg-id="5e7cb84a172a0f0007da69e4" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
+https://jmp2.uk/plu-5e7cb84a172a0f0007da69e4.m3u8
 #EXTINF:-1 tvg-id="ATBD1500003ES" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD1500003ES_20260505T035305SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
 https://jmp2.uk/stvp-ATBD1500003ES
 #EXTINF:-1 tvg-id="AUBD3800002RI" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBD3800002RI_20261110T043036SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
 https://jmp2.uk/stvp-AUBD3800002RI
+#EXTINF:-1 tvg-id="BE200002QI" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE200002QI_20250114T115634SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
+https://jmp2.uk/stvp-BE200002QI
+#EXTINF:-1 tvg-id="BR300025F5" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR300025F5_20260128T010123SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
+https://jmp2.uk/stvp-BR300025F5
 #EXTINF:-1 tvg-id="DE32000079E" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE32000079E_20260528T054506SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
 https://jmp2.uk/stvp-DE32000079E
 #EXTINF:-1 tvg-id="DKBD23000039Z" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD23000039Z_20250902T003558SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
 https://jmp2.uk/stvp-DKBD23000039Z
+#EXTINF:-1 tvg-id="ES3800001V1" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3800001V1_20260113T032331SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
+https://jmp2.uk/stvp-ES3800001V1
+#EXTINF:-1 tvg-id="FR1700004PK" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1700004PK_20260818T050835SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
+https://jmp2.uk/stvp-FR1700004PK
 #EXTINF:-1 tvg-id="GBBD2300003IK" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD2300003IK_20250805T005540SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
 https://jmp2.uk/stvp-GBBD2300003IK
 #EXTINF:-1 tvg-id="IN3000878C" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/IN3000878C_20261208T045013.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Red Bull TV
@@ -624,7 +628,7 @@ https://amg00378-maverickenterta-mavtv-vizious-y216k.amagi.tv/playlist/amg00378-
 #EXTINF:-1 tvg-id="RacerSelect.us@SD" tvg-name="RACER Select" tvg-logo="https://i.imgur.com/CurtYvn.png" tvg-country="USA" tvg-language="eng" group-title="赛车",RACER Select
 https://d85qrcmltdfp8.cloudfront.net/MAVTV_Select.m3u8
 #EXTINF:-1 tvg-id="99951269" tvg-name="RACER Select" tvg-logo="https://image.xumo.com/v1/channels/channel/99951269/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="赛车",RACER Select
-https://dbrb49pjoymg4.cloudfront.net/10001/99951269/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951269&ads.xumo_streamId=99951269&ads.channelId=99951269&ads.channelName=MAVTVSelect&ads.caid=MAVTVSelect&ads.csid=xumo_web_MAVTVSelect_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=3974&ads.xumo_contentName=MAVTVSelect&ads.xumo_providerId=3974&ads.xumo_providerName=MAVTVSelect&ads.asnw=&ads.xumo_channelName=MAVTVSelect&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=20ee2796-1824-41dd-a4d4-7214e235eca3&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/10001/99951269/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951269&ads.xumo_streamId=99951269&ads.channelId=99951269&ads.channelName=MAVTVSelect&ads.caid=MAVTVSelect&ads.csid=xumo_web_MAVTVSelect_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=3974&ads.xumo_contentName=MAVTVSelect&ads.xumo_providerId=3974&ads.xumo_providerName=MAVTVSelect&ads.asnw=&ads.xumo_channelName=MAVTVSelect&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=7d9f896c-d6f4-4099-86cd-82ea8473dcb3&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="CABD1200015FS" tvg-name="RACER Select" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200015FS_20260825T040526SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="赛车",RACER Select
 https://jmp2.uk/stvp-CABD1200015FS
 #EXTINF:-1 tvg-id="USBD1700019RN" tvg-name="RACER Select" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700019RN_20250819T224353SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="赛车",RACER Select
@@ -637,18 +641,26 @@ https://d265y4sk8257lt.cloudfront.net/nh.m3u8
 https://jmp2.uk/stvp-CABC2300006OP
 #EXTINF:-1 tvg-id="USBC3200019WF" tvg-name="NHRA TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3200019WF_20240528T020722SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="赛车",NHRA TV
 https://jmp2.uk/stvp-USBC3200019WF
-#EXTINF:-1 tvg-id="NZ2800002VO" tvg-name="MotoAmerica TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ2800002VO_20260901T054517SQUARE.png" tvg-country="New Zealand" tvg-language="eng" group-title="赛车",MotoAmerica TV
-https://jmp2.uk/stvp-NZ2800002VO
 #EXTINF:-1 tvg-id="AU2800001BT" tvg-name="MotoAmerica TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU2800001BT_20260901T053140SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="赛车",MotoAmerica TV
 https://jmp2.uk/stvp-AU2800001BT
+#EXTINF:-1 tvg-id="NZ2800002VO" tvg-name="MotoAmerica TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ2800002VO_20260901T054517SQUARE.png" tvg-country="New Zealand" tvg-language="eng" group-title="赛车",MotoAmerica TV
+https://jmp2.uk/stvp-NZ2800002VO
 #EXTINF:-1 tvg-id="CA1000004ZW" tvg-name="MotoAmerica TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1000004ZW_20260929T044638SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="赛车",MotoAmerica TV
 https://jmp2.uk/stvp-CA1000004ZW
 #EXTINF:-1 tvg-id="US1000014I6" tvg-name="MotoAmerica TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000014I6_20260727T081428SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="赛车",MotoAmerica TV
 https://jmp2.uk/stvp-US1000014I6
+#EXTINF:-1 tvg-id="CA2900012S9" tvg-name="UFC" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900012S9_20260727T081716SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
+https://jmp2.uk/stvp-CA2900012S9
+#EXTINF:-1 tvg-id="US2900017P2" tvg-name="UFC" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900017P2_20260421T143247SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
+https://jmp2.uk/stvp-US2900017P2
+#EXTINF:-1 tvg-id="99951134" tvg-name="UFC" tvg-logo="https://image.xumo.com/v1/channels/channel/99951134/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
+https://dbrb49pjoymg4.cloudfront.net/10001/99951134/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951134&ads.xumo_streamId=99951134&ads.channelId=99951134&ads.channelName=UFC&ads.caid=UFC&ads.csid=xumo_web_UFC_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=3345&ads.xumo_contentName=UFC&ads.xumo_providerId=3345&ads.xumo_providerName=UFC&ads.asnw=&ads.xumo_channelName=UFC&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=2c8c4800-301b-4b17-b276-e11b7c0b5598&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="66ed3e9d5e4a6e0008b346e0" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/66ed3e9d5e4a6e0008b346e0/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
 https://jmp2.uk/plu-66ed3e9d5e4a6e0008b346e0.m3u8
 #EXTINF:-1 tvg-id="66ed3eb27358ce000830df49" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/66ed3eb27358ce000830df49/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
 https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8
+#EXTINF:-1 tvg-id="677d9adfa9a51b0008497fa0" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/677d9adfa9a51b0008497fa0/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
+https://jmp2.uk/plu-677d9adfa9a51b0008497fa0.m3u8
 #EXTINF:-1 tvg-id="679203d4bc03978b9b4b79a6" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/679203d4bc03978b9b4b79a6/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
 https://jmp2.uk/plu-679203d4bc03978b9b4b79a6.m3u8
 #EXTINF:-1 tvg-id="6792044b680721c77c5b9ba2" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/6792044b680721c77c5b9ba2/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
@@ -661,42 +673,30 @@ https://jmp2.uk/plu-6792066f3de7c8cf941e7ce3.m3u8
 https://jmp2.uk/plu-67921b78b83355184c667770.m3u8
 #EXTINF:-1 tvg-id="67921b873de7c8cf94233f52" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/67921b873de7c8cf94233f52/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
 https://jmp2.uk/plu-67921b873de7c8cf94233f52.m3u8
-#EXTINF:-1 tvg-id="69a20556814d27f4ae630a92" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/69a20556814d27f4ae630a92/colorLogoPNG_1793732505762.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
-https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
-#EXTINF:-1 tvg-id="US2900017P2" tvg-name="UFC" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900017P2_20260421T143247SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
-https://jmp2.uk/stvp-US2900017P2
-#EXTINF:-1 tvg-id="99951134" tvg-name="UFC" tvg-logo="https://image.xumo.com/v1/channels/channel/99951134/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
-https://dbrb49pjoymg4.cloudfront.net/10001/99951134/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951134&ads.xumo_streamId=99951134&ads.channelId=99951134&ads.channelName=UFC&ads.caid=UFC&ads.csid=xumo_web_UFC_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=3345&ads.xumo_contentName=UFC&ads.xumo_providerId=3345&ads.xumo_providerName=UFC&ads.asnw=&ads.xumo_channelName=UFC&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=566eb58e-8ff9-417f-9e71-baefdf3711a0&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
-#EXTINF:-1 tvg-id="677d9adfa9a51b0008497fa0" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/677d9adfa9a51b0008497fa0/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
-https://jmp2.uk/plu-677d9adfa9a51b0008497fa0.m3u8
 #EXTINF:-1 tvg-id="67a52cd4ec91870008a62164" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/67a52cd4ec91870008a62164/colorLogoPNG_1797879488538.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
 https://jmp2.uk/plu-67a52cd4ec91870008a62164.m3u8
+#EXTINF:-1 tvg-id="69a20556814d27f4ae630a92" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/69a20556814d27f4ae630a92/colorLogoPNG_1798844919797.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
+https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
 #EXTINF:-1 tvg-id="BR2900005DJ" tvg-name="UFC" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR2900005DJ_20260901T055134SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
 https://jmp2.uk/stvp-BR2900005DJ
-#EXTINF:-1 tvg-id="CA2900012S9" tvg-name="UFC" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900012S9_20260727T081716SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",UFC
-https://jmp2.uk/stvp-CA2900012S9
 #EXTINF:-1 tvg-id="99951530" tvg-name="ONE Championship" tvg-logo="https://image.xumo.com/v1/channels/channel/99951530/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="格斗",ONE Championship
-https://dbrb49pjoymg4.cloudfront.net/10001/99951530/hls/master.m3u8?ads.xumo_channelId=99951530&ads.xumo_streamId=99951530&ads.channelId=99951530&ads.channelName=C15OneChampionship_us&ads.caid=C15OneChampionship&ads.csid=xumo_web_C15OneChampionship_ssai&ads.genre=Sport,Sports,SC&ads._fw_content_genre=Sport,Sports,SC&ads._fw_coppa=0&ads.xumo_contentId=4403&ads.xumo_contentName=C15OneChampionship&ads.xumo_providerId=4403&ads.xumo_providerName=C15OneChampionship&ads._fw_ifa_type=&ads._fw_did=ec0a8b94-e39b-45ba-8da0-213ad823192e&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
+https://dbrb49pjoymg4.cloudfront.net/10001/99951530/hls/master.m3u8?ads.xumo_channelId=99951530&ads.xumo_streamId=99951530&ads.channelId=99951530&ads.channelName=C15OneChampionship_us&ads.caid=C15OneChampionship&ads.csid=xumo_web_C15OneChampionship_ssai&ads.genre=Sport,Sports,SC&ads._fw_content_genre=Sport,Sports,SC&ads._fw_coppa=0&ads.xumo_contentId=4403&ads.xumo_contentName=C15OneChampionship&ads.xumo_providerId=4403&ads.xumo_providerName=C15OneChampionship&ads._fw_ifa_type=&ads._fw_did=2e43d2c2-a39f-45ab-b56b-11e360d32757&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
 #EXTINF:-1 tvg-id="CA2600001D9" tvg-name="ONE Championship" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/CA2600001D9_20260421T141225.png" tvg-country="USA" tvg-language="eng" group-title="格斗",ONE Championship
 https://jmp2.uk/stvp-CA2600001D9
 #EXTINF:-1 tvg-id="US2600006VY" tvg-name="ONE Championship" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600006VY_20260421T143414SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",ONE Championship
 https://jmp2.uk/stvp-US2600006VY
 #EXTINF:-1 tvg-id="99991278" tvg-name="GLORY Kickboxing" tvg-logo="https://image.xumo.com/v1/channels/channel/99991278/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="格斗",GLORY Kickboxing
-https://dbrb49pjoymg4.cloudfront.net/10001/99991278/hls/playlist.m3u8?ads.xumo_channelId=99991278&ads._fw_ifa_type=&ads._fw_did=3112df74-bbb2-4fc7-afbf-e8da3948564c&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=Glory&ads.csid=xumo_web_Glory_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_rating=&ads.xumo_contentId=203&ads.xumo_contentName=Glory&ads.xumo_providerId=203&ads.xumo_providerName=Glory&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991278&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+https://dbrb49pjoymg4.cloudfront.net/10001/99991278/hls/playlist.m3u8?ads.xumo_channelId=99991278&ads._fw_ifa_type=&ads._fw_did=c16cf8d2-08bd-452b-9526-31358a912b06&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=Glory&ads.csid=xumo_web_Glory_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_rating=&ads.xumo_contentId=203&ads.xumo_contentName=Glory&ads.xumo_providerId=203&ads.xumo_providerName=Glory&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991278&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 #EXTINF:-1 tvg-id="GloryKickboxing.us@Poland" tvg-name="GLORY Kickboxing" tvg-logo="https://i.imgur.com/tS7Ub7i.png" tvg-country="Poland" tvg-language="pol" group-title="格斗",GLORY Kickboxing
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="BellatorMMA.us@SD" tvg-name="Bellator MMA" tvg-logo="https://i.imgur.com/VBKoLHk.png" tvg-country="USA" tvg-language="eng" group-title="格斗",Bellator MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 #EXTINF:-1 tvg-id="US1000006HT" tvg-name="Bellator MMA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000006HT_20260421T142118SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="格斗",Bellator MMA
 https://jmp2.uk/stvp-US1000006HT
-#EXTINF:-1 tvg-id="PFLMMA.us@SD" tvg-name="PFL MMA" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/f4058a54-67b9-432c-b80e-3bfcf8d2d6d1-width200-quality90.jpeg" tvg-country="USA" tvg-language="eng" group-title="格斗",PFL MMA
-https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="6334a574605f140007e233c4" tvg-name="PFL MMA" tvg-logo="https://images.pluto.tv/channels/6334a574605f140007e233c4/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="格斗",PFL MMA
-https://jmp2.uk/plu-6334a574605f140007e233c4.m3u8
-#EXTINF:-1 tvg-id="99951203" tvg-name="PFL MMA" tvg-logo="https://image.xumo.com/v1/channels/channel/99951203/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="格斗",PFL MMA
-https://dbrb49pjoymg4.cloudfront.net/10001/99951203/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951203&ads.xumo_streamId=99951203&ads.channelId=99951203&ads.channelName=ProFightersLeagueMMA&ads.caid=ProFightersLeagueMMA&ads.csid=xumo_web_ProFightersLeagueMMA_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=3852&ads.xumo_contentName=ProFightersLeagueMMA&ads.xumo_providerId=3852&ads.xumo_providerName=ProFightersLeagueMMA&ads.asnw=&ads.xumo_channelName=ProFightersLeagueMMA&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=eacf4cbf-9994-407b-8f9b-3ba5444e93fb&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="PFLMMA.us@SD" tvg-name="PFL MMA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" tvg-country="USA" tvg-language="eng" group-title="格斗",PFL MMA
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
+#EXTINF:-1 tvg-id="PFLMMA.us@SD" tvg-name="PFL MMA" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/f4058a54-67b9-432c-b80e-3bfcf8d2d6d1-width200-quality90.jpeg" tvg-country="USA" tvg-language="eng" group-title="格斗",PFL MMA
+https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="64f6163a30ab3300083d870e" tvg-name="PFL MMA" tvg-logo="https://images.pluto.tv/channels/64f6163a30ab3300083d870e/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="格斗",PFL MMA
 https://jmp2.uk/plu-64f6163a30ab3300083d870e.m3u8
 #EXTINF:-1 tvg-id="FightNetwork.ca@SD" tvg-name="Fight Network" tvg-logo="https://i.imgur.com/vlKPZHR.png" tvg-country="Canada" tvg-language="eng" group-title="格斗",Fight Network
@@ -709,22 +709,14 @@ https://pb-783hpus5r91wv.akamaized.net/playlist.m3u8
 https://jmp2.uk/plu-5de94dacb394a300099fa22a.m3u8
 #EXTINF:-1 tvg-id="66c86fed85e28d0008f8a9ec" tvg-name="PGA TOUR" tvg-logo="https://images.pluto.tv/channels/66c86fed85e28d0008f8a9ec/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
 https://jmp2.uk/plu-66c86fed85e28d0008f8a9ec.m3u8
-#EXTINF:-1 tvg-id="66c870112630fc0008137ae2" tvg-name="PGA TOUR" tvg-logo="https://images.pluto.tv/channels/66c870112630fc0008137ae2/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
-https://jmp2.uk/plu-66c870112630fc0008137ae2.m3u8
+#EXTINF:-1 tvg-id="66c86fff9ba9e800080d8ebe" tvg-name="PGA TOUR" tvg-logo="https://images.pluto.tv/channels/66c86fff9ba9e800080d8ebe/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
+https://jmp2.uk/plu-66c86fff9ba9e800080d8ebe.m3u8
 #EXTINF:-1 tvg-id="66d885aef0f17500084b6750" tvg-name="PGA TOUR" tvg-logo="https://images.pluto.tv/channels/66d885aef0f17500084b6750/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
 https://jmp2.uk/plu-66d885aef0f17500084b6750.m3u8
 #EXTINF:-1 tvg-id="AU2300010V1" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU2300010V1_20260812T041040SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
 https://jmp2.uk/stvp-AU2300010V1
 #EXTINF:-1 tvg-id="DK300014G1" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK300014G1_20251013T053337SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
 https://jmp2.uk/stvp-DK300014G1
-#EXTINF:-1 tvg-id="99991281" tvg-name="PGA TOUR" tvg-logo="https://image.xumo.com/v1/channels/channel/99991281/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
-https://d1195tnygmyfvk.cloudfront.net/10000/99991281/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99991281&ads.xumo_streamId=99991281&ads.channelId=99991281&ads.asnw=&ads.caid=PGATour&ads.csid=xumo_web_PGATour_ssai&ads._fw_coppa=0&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads.xumo_contentId=211&ads.xumo_contentName=PGATour&ads.xumo_providerId=211&ads.xumo_providerName=PGATour&ads.appName=xumo&ads._fw_ifa_type=&ads._fw_did=ce7a6291-0f44-4aff-84dd-99fa7233d1d0&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
-#EXTINF:-1 tvg-id="66c86fff9ba9e800080d8ebe" tvg-name="PGA TOUR" tvg-logo="https://images.pluto.tv/channels/66c86fff9ba9e800080d8ebe/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
-https://jmp2.uk/plu-66c86fff9ba9e800080d8ebe.m3u8
-#EXTINF:-1 tvg-id="CA1300004QB" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1300004QB_20260622T060254SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
-https://jmp2.uk/stvp-CA1300004QB
-#EXTINF:-1 tvg-id="GB300036IM" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB300036IM_20250218T040040SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
-https://jmp2.uk/stvp-GB300036IM
 #EXTINF:-1 tvg-id="KRBD3100007WB" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD3100007WB_20260422T013751SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
 https://jmp2.uk/stvp-KRBD3100007WB
 #EXTINF:-1 tvg-id="NL300013J8" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL300013J8_20250218T040405SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
@@ -735,16 +727,24 @@ https://jmp2.uk/stvp-NO3000172I
 https://jmp2.uk/stvp-NZ300002IF
 #EXTINF:-1 tvg-id="SE300019LT" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE300019LT_20251013T054742SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
 https://jmp2.uk/stvp-SE300019LT
+#EXTINF:-1 tvg-id="99991281" tvg-name="PGA TOUR" tvg-logo="https://image.xumo.com/v1/channels/channel/99991281/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
+https://d1195tnygmyfvk.cloudfront.net/10000/99991281/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99991281&ads.xumo_streamId=99991281&ads.channelId=99991281&ads.asnw=&ads.caid=PGATour&ads.csid=xumo_web_PGATour_ssai&ads._fw_coppa=0&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads.xumo_contentId=211&ads.xumo_contentName=PGATour&ads.xumo_providerId=211&ads.xumo_providerName=PGATour&ads.appName=xumo&ads._fw_ifa_type=&ads._fw_did=4bf85b47-033e-4ad6-9153-477d0ecd4ac0&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="66c870112630fc0008137ae2" tvg-name="PGA TOUR" tvg-logo="https://images.pluto.tv/channels/66c870112630fc0008137ae2/colorLogoPNG.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
+https://jmp2.uk/plu-66c870112630fc0008137ae2.m3u8
+#EXTINF:-1 tvg-id="CA1300004QB" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1300004QB_20260622T060254SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
+https://jmp2.uk/stvp-CA1300004QB
+#EXTINF:-1 tvg-id="GB300036IM" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB300036IM_20250218T040040SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
+https://jmp2.uk/stvp-GB300036IM
 #EXTINF:-1 tvg-id="US400001M2" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US400001M2_20250616T221728SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",PGA TOUR
 https://jmp2.uk/stvp-US400001M2
 #EXTINF:-1 tvg-id="FI300013ZC" tvg-name="PGA TOUR" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI300013ZC_20250218T040011SQUARE.png" tvg-country="Finland" tvg-language="fin" group-title="高尔夫",PGA TOUR
 https://jmp2.uk/stvp-FI300013ZC
 #EXTINF:-1 tvg-id="65493029ab052400089e9d2f" tvg-name="GolfPass" tvg-logo="https://images.pluto.tv/channels/65493029ab052400089e9d2f/colorLogoPNG_1766432879705.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",GolfPass
 https://jmp2.uk/plu-65493029ab052400089e9d2f.m3u8
-#EXTINF:-1 tvg-id="99951462" tvg-name="GolfPass" tvg-logo="https://image.xumo.com/v1/channels/channel/99951462/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="高尔夫",GolfPass
-https://d4whmvwm0rdvi.cloudfront.net/10007/99951462/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951462&ads.xumo_streamId=99951462&ads.channelId=99951462&ads.asnw=535279&ads.afid=440667964&ads.sfid=23817285&ads.csid=xumo_web_versantgolfpass_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4292&ads.xumo_contentName=VersantGOLFPASS&ads.xumo_providerId=4292&ads.xumo_providerName=VersantGOLFPASS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=b4b3b07a-047d-4768-a002-9939f7d86d3d&ads._fw_vcid2=512116:b4b3b07a-047d-4768-a002-9939f7d86d3d&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
 #EXTINF:-1 tvg-id="USBB400000145" tvg-name="GolfPass" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB400000145_20260818T061041SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="高尔夫",GolfPass
 https://jmp2.uk/stvp-USBB400000145
+#EXTINF:-1 tvg-id="99951462" tvg-name="GolfPass" tvg-logo="https://image.xumo.com/v1/channels/channel/99951462/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="高尔夫",GolfPass
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951462/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951462&ads.xumo_streamId=99951462&ads.channelId=99951462&ads.asnw=535279&ads.afid=440667964&ads.sfid=23817285&ads.csid=xumo_web_versantgolfpass_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4292&ads.xumo_contentName=VersantGOLFPASS&ads.xumo_providerId=4292&ads.xumo_providerName=VersantGOLFPASS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=c51d203f-736e-4a76-a5ca-bfa39b654a19&ads._fw_vcid2=512116:c51d203f-736e-4a76-a5ca-bfa39b654a19&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
 #EXTINF:-1 tvg-id="OneGolf.pk@SD" tvg-name="One Golf" tvg-logo="https://i.imgur.com/7JhaEW5.png" tvg-country="Pakistan" tvg-language="urd" group-title="高尔夫",One Golf
 http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
 #EXTINF:-1 tvg-id="IT800003V4" tvg-name="SuperTennis" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT800003V4_20260915T041845SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="网球",SuperTennis
@@ -758,27 +758,27 @@ https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/
 #EXTINF:-1 tvg-id="ACCDigitalNetwork.us@SD" tvg-name="ACC Digital Network" tvg-logo="https://i.imgur.com/V6Kaqha.png" tvg-country="USA" tvg-language="eng" group-title="篮球",ACC Digital Network
 https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8
 #EXTINF:-1 tvg-id="99991315" tvg-name="ACC Digital Network" tvg-logo="https://image.xumo.com/v1/channels/channel/99991315/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="篮球",ACC Digital Network
-https://dbrb49pjoymg4.cloudfront.net/10001/99991315/hls/playlist.m3u8?ads.xumo_channelId=99991315&ads._fw_ifa_type=&ads._fw_did=d9ff814f-a3b3-4d4c-9696-2a8a0e56ed01&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=ACCDigitalNetwork&ads.csid=xumo_web_ACCDigitalNetwork_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=251&ads.xumo_contentName=ACCDigitalNetwork&ads.xumo_providerId=251&ads.xumo_providerName=ACCDigitalNetwork&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991315&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+https://dbrb49pjoymg4.cloudfront.net/10001/99991315/hls/playlist.m3u8?ads.xumo_channelId=99991315&ads._fw_ifa_type=&ads._fw_did=907aa61a-7440-4567-9878-5a9d4859d46e&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=ACCDigitalNetwork&ads.csid=xumo_web_ACCDigitalNetwork_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=251&ads.xumo_contentName=ACCDigitalNetwork&ads.xumo_providerId=251&ads.xumo_providerName=ACCDigitalNetwork&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991315&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 #EXTINF:-1 tvg-id="USBD25000161U" tvg-name="ACC Digital Network" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD25000161U_20250304T041450SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="篮球",ACC Digital Network
 https://jmp2.uk/stvp-USBD25000161U
-#EXTINF:-1 tvg-id="CA4100001H8" tvg-name="Big 12 Studios" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4100001H8_20260421T140754SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="篮球",Big 12 Studios
-https://jmp2.uk/stvp-CA4100001H8
 #EXTINF:-1 tvg-id="US37000017A" tvg-name="Big 12 Studios" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US37000017A_20260421T143312SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="篮球",Big 12 Studios
 https://jmp2.uk/stvp-US37000017A
 #EXTINF:-1 tvg-id="99951359" tvg-name="Big 12 Studios" tvg-logo="https://image.xumo.com/v1/channels/channel/99951359/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="篮球",Big 12 Studios
-https://dbrb49pjoymg4.cloudfront.net/10001/99951359/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951359&ads.xumo_streamId=99951359&ads.channelId=99951359&ads.channelName=RaycomSportsBig12Studios&ads.caid=RaycomSportsBig12Studios&ads.csid=xumo_web_RaycomSportsBig12Studios_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4123&ads.xumo_contentName=RaycomSportsBig12Studios&ads.xumo_providerId=4123&ads.xumo_providerName=RaycomSportsBig12Studios&ads.asnw=&ads.xumo_channelName=RaycomSportsBig12Studios&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=c4658f35-703d-4739-a90d-caafc6fd0daf&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/10001/99951359/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951359&ads.xumo_streamId=99951359&ads.channelId=99951359&ads.channelName=RaycomSportsBig12Studios&ads.caid=RaycomSportsBig12Studios&ads.csid=xumo_web_RaycomSportsBig12Studios_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4123&ads.xumo_contentName=RaycomSportsBig12Studios&ads.xumo_providerId=4123&ads.xumo_providerName=RaycomSportsBig12Studios&ads.asnw=&ads.xumo_channelName=RaycomSportsBig12Studios&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=4ff85bae-025b-4154-af96-8cc9256b2057&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="CA4100001H8" tvg-name="Big 12 Studios" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4100001H8_20260421T140754SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="篮球",Big 12 Studios
+https://jmp2.uk/stvp-CA4100001H8
 #EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac-12 Insider" tvg-logo="https://i.imgur.com/736QREy.png" tvg-country="USA" tvg-language="eng" group-title="篮球",Pac-12 Insider
 https://pac12-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FloHockey.us@HD" tvg-name="FloHockey" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" tvg-country="USA" tvg-language="eng" group-title="冰球",FloHockey
 https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="6a67825875fd5e3828e83703" tvg-name="FloHockey" tvg-logo="https://images.pluto.tv/channels/6a67825875fd5e3828e83703/colorLogoPNG_1785780851784.png" tvg-country="USA" tvg-language="eng" group-title="冰球",FloHockey
+https://jmp2.uk/plu-6a67825875fd5e3828e83703.m3u8
+#EXTINF:-1 tvg-id="99951618" tvg-name="FloHockey" tvg-logo="https://image.xumo.com/v1/channels/channel/99951618/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="冰球",FloHockey
+https://dbrb49pjoymg4.cloudfront.net/10001/99951618/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951618&ads.xumo_streamId=99951618&ads.channelId=99951618&ads.channelName=FloHockey247&ads.caid=FloHockey247&ads.csid=xumo_web_FloHockey247_ssai&ads.genre=Sports,Sport,SE,SN&ads._fw_content_genre=Sports,Sport,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4598&ads.xumo_contentName=FloHockey247&ads.xumo_providerId=4598&ads.xumo_providerName=FloHockey247&ads.asnw=&ads.xumo_channelName=FloHockey247&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=a9c6ae36-a6c4-4693-a11f-9d1ea132b05f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="6a6772429547fd4fecfab76c" tvg-name="FloHockey" tvg-logo="https://images.pluto.tv/channels/6a6772429547fd4fecfab76c/colorLogoPNG_1785825039671.png" tvg-country="USA" tvg-language="eng" group-title="冰球",FloHockey
 https://jmp2.uk/plu-6a6772429547fd4fecfab76c.m3u8
 #EXTINF:-1 tvg-id="6a6772828a40fc87bc5b2782" tvg-name="FloHockey" tvg-logo="https://images.pluto.tv/channels/6a6772828a40fc87bc5b2782/colorLogoPNG_1785825090378.png" tvg-country="USA" tvg-language="eng" group-title="冰球",FloHockey
 https://jmp2.uk/plu-6a6772828a40fc87bc5b2782.m3u8
-#EXTINF:-1 tvg-id="6a67825875fd5e3828e83703" tvg-name="FloHockey" tvg-logo="https://images.pluto.tv/channels/6a67825875fd5e3828e83703/colorLogoPNG_1785780851784.png" tvg-country="USA" tvg-language="eng" group-title="冰球",FloHockey
-https://jmp2.uk/plu-6a67825875fd5e3828e83703.m3u8
-#EXTINF:-1 tvg-id="99951618" tvg-name="FloHockey" tvg-logo="https://image.xumo.com/v1/channels/channel/99951618/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="冰球",FloHockey
-https://dbrb49pjoymg4.cloudfront.net/10001/99951618/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951618&ads.xumo_streamId=99951618&ads.channelId=99951618&ads.channelName=FloHockey247&ads.caid=FloHockey247&ads.csid=xumo_web_FloHockey247_ssai&ads.genre=Sports,Sport,SE,SN&ads._fw_content_genre=Sports,Sport,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4598&ads.xumo_contentName=FloHockey247&ads.xumo_providerId=4598&ads.xumo_providerName=FloHockey247&ads.asnw=&ads.xumo_channelName=FloHockey247&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=6249372b-0928-4559-9060-3129511deb47&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="6a6772af1b1c90d8bf8609a7" tvg-name="FloHockey" tvg-logo="https://images.pluto.tv/channels/6a6772af1b1c90d8bf8609a7/colorLogoPNG_1785825136136.png" tvg-country="USA" tvg-language="eng" group-title="冰球",FloHockey
 https://jmp2.uk/plu-6a6772af1b1c90d8bf8609a7.m3u8
 #EXTINF:-1 tvg-id="KHL.ru@SD" tvg-name="KHL" tvg-logo="https://i.imgur.com/RgdHdOV.png" tvg-country="Russia" tvg-language="rus" group-title="冰球",KHL
@@ -818,25 +818,25 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forc
 #EXTINF:-1 tvg-id="RaiSport.it" tvg-name="Rai Sport" tvg-logo="https://i.imgur.com/6PEevOM.png" tvg-country="Italy" tvg-language="ita" group-title="综合体育",Rai Sport
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=raiplayappletv
 #EXTINF:-1 tvg-id="TVPSport.pl@SD" tvg-name="TVP Sport" tvg-logo="https://i.imgur.com/JUZDOCO.png" tvg-country="Poland" tvg-language="pol" group-title="综合体育",TVP Sport
-https://tvpi.bartek.lol/tvpsport.m3u8
+http://91.226.96.110:5555/tvpsport/index.m3u8
 #EXTINF:-1 tvg-id="TRTSporYildiz.tr@SD" tvg-name="TRT Spor" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" tvg-country="Türkiye" tvg-language="tur" group-title="综合体育",TRT Spor
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="TRTSpor.tr@SD" tvg-name="TRT Spor" tvg-logo="https://i.imgur.com/6tv0zxh.png" tvg-country="Türkiye" tvg-language="tur" group-title="综合体育",TRT Spor
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ExtremeSportsChannel.ru@SD" tvg-name="Extreme Sports Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png" tvg-country="Russia" tvg-language="rus" group-title="其他体育",Extreme Sports Channel
 http://46.32.176.50/extremesport/index.m3u8
+#EXTINF:-1 tvg-id="LU2400001XG" tvg-name="World of Freesports" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU2400001XG_20260929T042116SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",World of Freesports
+https://jmp2.uk/stvp-LU2400001XG
+#EXTINF:-1 tvg-id="NL2400001GR" tvg-name="World of Freesports" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL2400001GR_20260929T042316SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",World of Freesports
+https://jmp2.uk/stvp-NL2400001GR
+#EXTINF:-1 tvg-id="ATBD5000002B1" tvg-name="World of Freesports" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD5000002B1_20250107T022450SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",World of Freesports
+https://jmp2.uk/stvp-ATBD5000002B1
 #EXTINF:-1 tvg-id="BE2400002E6" tvg-name="World of Freesports" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2400002E6_20260929T035817SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",World of Freesports
 https://jmp2.uk/stvp-BE2400002E6
 #EXTINF:-1 tvg-id="CHBD5000001T0" tvg-name="World of Freesports" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBD5000001T0_20250107T025625SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",World of Freesports
 https://jmp2.uk/stvp-CHBD5000001T0
 #EXTINF:-1 tvg-id="DEBD5000002EW" tvg-name="World of Freesports" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD5000002EW_20250107T024757SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",World of Freesports
 https://jmp2.uk/stvp-DEBD5000002EW
-#EXTINF:-1 tvg-id="LU2400001XG" tvg-name="World of Freesports" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU2400001XG_20260929T042116SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",World of Freesports
-https://jmp2.uk/stvp-LU2400001XG
-#EXTINF:-1 tvg-id="ATBD5000002B1" tvg-name="World of Freesports" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD5000002B1_20250107T022450SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",World of Freesports
-https://jmp2.uk/stvp-ATBD5000002B1
-#EXTINF:-1 tvg-id="NL2400001GR" tvg-name="World of Freesports" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL2400001GR_20260929T042316SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",World of Freesports
-https://jmp2.uk/stvp-NL2400001GR
 #EXTINF:-1 tvg-id="WorldofFreesports.de@SD" tvg-name="World of Freesports" tvg-logo="https://i.imgur.com/lta5Mog.png" tvg-country="Germany" tvg-language="deu" group-title="其他体育",World of Freesports
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldofFreesports.de@Poland" tvg-name="World of Freesports" tvg-logo="https://i.imgur.com/lta5Mog.png" tvg-country="Germany" tvg-language="deu" group-title="其他体育",World of Freesports
@@ -844,7 +844,7 @@ https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_dat
 #EXTINF:-1 tvg-id="ITBC400005TF" tvg-name="Adventure Sports Network" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC400005TF_20250131T145305SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Adventure Sports Network
 https://jmp2.uk/stvp-ITBC400005TF
 #EXTINF:-1 tvg-id="99951611" tvg-name="Ski & Snowboard World Cup" tvg-logo="https://image.xumo.com/v1/channels/channel/99951611/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="其他体育",Ski & Snowboard World Cup
-https://dbrb49pjoymg4.cloudfront.net/10001/99951611/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951611&ads.xumo_streamId=99951611&ads.channelId=99951611&ads.channelName=C15SkiAndSnowboardWorldCup&ads.caid=C15SkiAndSnowboardWorldCup&ads.csid=xumo_web_C15SkiAndSnowboardWorldCup_ssai&ads.genre=Sports,Sport,SE,SN&ads._fw_content_genre=Sports,Sport,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4563&ads.xumo_contentName=C15SkiAndSnowboardWorldCup&ads.xumo_providerId=4563&ads.xumo_providerName=C15SkiAndSnowboardWorldCup&ads.asnw=&ads.xumo_channelName=C15SkiAndSnowboardWorldCup&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=115b9ef3-e404-4ae7-88a4-4560eb379d0c&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/10001/99951611/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951611&ads.xumo_streamId=99951611&ads.channelId=99951611&ads.channelName=C15SkiAndSnowboardWorldCup&ads.caid=C15SkiAndSnowboardWorldCup&ads.csid=xumo_web_C15SkiAndSnowboardWorldCup_ssai&ads.genre=Sports,Sport,SE,SN&ads._fw_content_genre=Sports,Sport,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4563&ads.xumo_contentName=C15SkiAndSnowboardWorldCup&ads.xumo_providerId=4563&ads.xumo_providerName=C15SkiAndSnowboardWorldCup&ads.asnw=&ads.xumo_channelName=C15SkiAndSnowboardWorldCup&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=2466c8b0-9846-49fa-a033-978b4e0f3d6c&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" tvg-country="UK" tvg-language="eng" group-title="其他体育",Strongman Champions League
 https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" tvg-country="UK" tvg-language="eng" group-title="其他体育",Strongman Champions League
@@ -863,10 +863,12 @@ https://rightsboosterltd-scl-1-nl.samsung.wurl.tv/playlist.m3u8
 https://rightsboosterltd-scl-1-no.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" tvg-country="UK" tvg-language="eng" group-title="其他体育",Strongman Champions League
 https://rightsboosterltd-scl-1-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="GBBC90001089" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC90001089_20250107T153921SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
-https://jmp2.uk/stvp-GBBC90001089
+#EXTINF:-1 tvg-id="NOBC3900005T7" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBC3900005T7_20250114T080704SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
+https://jmp2.uk/stvp-NOBC3900005T7
+#EXTINF:-1 tvg-id="SEBC900003U7" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBC900003U7_20250114T074154SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
+https://jmp2.uk/stvp-SEBC900003U7
 #EXTINF:-1 tvg-id="99951180" tvg-name="Strongman Champions League" tvg-logo="https://image.xumo.com/v1/channels/channel/99951180/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
-https://dbrb49pjoymg4.cloudfront.net/10001/99951180/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951180&ads.xumo_streamId=99951180&ads.channelId=99951180&ads.channelName=RightsBoosterStrongmanChamp&ads.caid=RightsBoosterStrongmanChamp&ads.csid=xumo_web_RightsBoosterStrongmanChamp_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=3808&ads.xumo_contentName=RightsBoosterStrongmanChamp&ads.xumo_providerId=3808&ads.xumo_providerName=RightsBoosterStrongmanChamp&ads.asnw=&ads.xumo_channelName=RightsBoosterStrongmanChamp&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=a278539f-40d7-431c-9e33-c1b0f142dbb5&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/10001/99951180/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951180&ads.xumo_streamId=99951180&ads.channelId=99951180&ads.channelName=RightsBoosterStrongmanChamp&ads.caid=RightsBoosterStrongmanChamp&ads.csid=xumo_web_RightsBoosterStrongmanChamp_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=3808&ads.xumo_contentName=RightsBoosterStrongmanChamp&ads.xumo_providerId=3808&ads.xumo_providerName=RightsBoosterStrongmanChamp&ads.asnw=&ads.xumo_channelName=RightsBoosterStrongmanChamp&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=e287505d-08b9-4bfa-bdd7-70874e352eb9&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="ATBA3300010PU" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300010PU_20250107T022226SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
 https://jmp2.uk/stvp-ATBA3300010PU
 #EXTINF:-1 tvg-id="BEBD4100001VB" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBD4100001VB_20250114T115641SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
@@ -877,12 +879,10 @@ https://jmp2.uk/stvp-CHBA3300011A6
 https://jmp2.uk/stvp-DEBA3300016EV
 #EXTINF:-1 tvg-id="DKBC3900003CZ" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBC3900003CZ_20250114T120251SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
 https://jmp2.uk/stvp-DKBC3900003CZ
+#EXTINF:-1 tvg-id="GBBC90001089" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC90001089_20250107T153921SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
+https://jmp2.uk/stvp-GBBC90001089
 #EXTINF:-1 tvg-id="NLBB4900005YY" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB4900005YY_20250114T081210SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
 https://jmp2.uk/stvp-NLBB4900005YY
-#EXTINF:-1 tvg-id="NOBC3900005T7" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBC3900005T7_20250114T080704SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
-https://jmp2.uk/stvp-NOBC3900005T7
-#EXTINF:-1 tvg-id="SEBC900003U7" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBC900003U7_20250114T074154SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Strongman Champions League
-https://jmp2.uk/stvp-SEBC900003U7
 #EXTINF:-1 tvg-id="Strongman.us@Germany" tvg-name="Strongman Champions League" tvg-logo="https://i.imgur.com/bVQBF6R.png" tvg-country="USA" tvg-language="deu" group-title="其他体育",Strongman Champions League
 https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FIBC3900005DG" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBC3900005DG_20250114T073048SQUARE.png" tvg-country="Finland" tvg-language="fin" group-title="其他体育",Strongman Champions League
@@ -901,18 +901,18 @@ https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8
 https://jmp2.uk/plu-655b7cbb2c46f300086f0afa.m3u8
 #EXTINF:-1 tvg-id="66fd35e44ca31f0008060b77" tvg-name="Pluto TV Snooker 900" tvg-logo="https://images.pluto.tv/channels/66fd35e44ca31f0008060b77/colorLogoPNG_1762954633607.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Pluto TV Snooker 900
 https://jmp2.uk/plu-66fd35e44ca31f0008060b77.m3u8
+#EXTINF:-1 tvg-id="68ac5543a1ac0c90f2c8943e" tvg-name="Pluto TV Snooker 900" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Pluto TV Snooker 900
+https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8
 #EXTINF:-1 tvg-id="69148c470155f9b136b5d856" tvg-name="Pluto TV Snooker 900" tvg-logo="https://images.pluto.tv/channels/69148c470155f9b136b5d856/colorLogoPNG_1763054842514.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Pluto TV Snooker 900
 https://jmp2.uk/plu-69148c470155f9b136b5d856.m3u8
 #EXTINF:-1 tvg-id="69148c76e9dec35c9269a16c" tvg-name="Pluto TV Snooker 900" tvg-logo="https://images.pluto.tv/channels/69148c76e9dec35c9269a16c/colorLogoPNG_1763016465334.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Pluto TV Snooker 900
 https://jmp2.uk/plu-69148c76e9dec35c9269a16c.m3u8
-#EXTINF:-1 tvg-id="68ac5543a1ac0c90f2c8943e" tvg-name="Pluto TV Snooker 900" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="USA" tvg-language="eng" group-title="其他体育",Pluto TV Snooker 900
-https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSnooker900.se@DK" tvg-name="Pluto TV Snooker 900" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="Sweden" tvg-language="swe" group-title="其他体育",Pluto TV Snooker 900
 https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSnooker900.se@SE" tvg-name="Pluto TV Snooker 900" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="Sweden" tvg-language="swe" group-title="其他体育",Pluto TV Snooker 900
-https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSnooker900.se@NO" tvg-name="Pluto TV Snooker 900" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="Sweden" tvg-language="swe" group-title="其他体育",Pluto TV Snooker 900
 https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.se@SE" tvg-name="Pluto TV Snooker 900" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="Sweden" tvg-language="swe" group-title="其他体育",Pluto TV Snooker 900
+https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8
 #EXTINF:-1 tvg-id="Volleyball.ru@SD" tvg-name="Volleyball" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" tvg-country="Russia" tvg-language="rus" group-title="其他体育",Volleyball
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHandboldLive.se@DK" tvg-name="Pluto TV Handball Live" tvg-logo="https://images.pluto.tv/channels/6618f54baec96800081525ec/colorLogoPNG_1762173655031.png" tvg-country="Sweden" tvg-language="swe" group-title="其他体育",Pluto TV Handball Live
@@ -942,7 +942,7 @@ https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-
 #EXTINF:-1 tvg-id="SportsGrid.us@SD" tvg-name="SportsGrid" tvg-logo="https://i.imgur.com/ulGKX30.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",SportsGrid
 https://sportsgrid-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="99951586" tvg-name="SportsGrid" tvg-logo="https://image.xumo.com/v1/channels/channel/99951586/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="综合体育",SportsGrid
-https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=da943fef-98ff-4406-a891-768f7a77467f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=82e587d9-b5fb-4193-b53e-8c18491f148b&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="USBA300031OT" tvg-name="SportsGrid" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300031OT_20261103T171519SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",SportsGrid
 https://jmp2.uk/stvp-USBA300031OT
 #EXTINF:-1 tvg-id="Stadium.us@SD" tvg-name="Stadium" tvg-logo="https://i.imgur.com/SnZOiER.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",Stadium
@@ -953,16 +953,16 @@ https://jmp2.uk/stvp-USAJ3504705A
 http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
 #EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD" tvg-name="fubo Sports Network" tvg-logo="https://i.imgur.com/qFNRJLb.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",fubo Sports Network
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="99951548" tvg-name="fubo Sports Network" tvg-logo="https://image.xumo.com/v1/channels/channel/99951548/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="综合体育",fubo Sports Network
-https://dbrb49pjoymg4.cloudfront.net/10001/99951548/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951548&ads.xumo_streamId=99951548&ads.channelId=99951548&ads.channelName=FuboTV&ads.caid=FuboTV&ads.csid=xumo_web_FuboTV_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0.0&ads.xumo_contentId=1046&ads.xumo_contentName=FuboTV&ads.xumo_providerId=1046&ads.xumo_providerName=FuboTV&ads.asnw=&ads.xumo_channelName=FuboTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=a6f73c9f-954c-4002-bdd1-b1fd70c02b9b&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="USAJ2200023Z0" tvg-name="fubo Sports Network" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ2200023Z0_20251014T230120SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",fubo Sports Network
 https://jmp2.uk/stvp-USAJ2200023Z0
-#EXTINF:-1 tvg-id="DEBD26000034M" tvg-name="More Than Sports TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD26000034M_20250107T024343SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",More Than Sports TV
-https://jmp2.uk/stvp-DEBD26000034M
+#EXTINF:-1 tvg-id="99951548" tvg-name="fubo Sports Network" tvg-logo="https://image.xumo.com/v1/channels/channel/99951548/168x168.png?type=color_onBlack" tvg-country="USA" tvg-language="eng" group-title="综合体育",fubo Sports Network
+https://dbrb49pjoymg4.cloudfront.net/10001/99951548/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951548&ads.xumo_streamId=99951548&ads.channelId=99951548&ads.channelName=FuboTV&ads.caid=FuboTV&ads.csid=xumo_web_FuboTV_ssai&ads.genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_content_genre=Sport,Sports,SC,SE,SN,IAB17&ads._fw_coppa=0.0&ads.xumo_contentId=1046&ads.xumo_contentName=FuboTV&ads.xumo_providerId=1046&ads.xumo_providerName=FuboTV&ads.asnw=&ads.xumo_channelName=FuboTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=45a77054-0918-4831-bd8d-898fc587c135&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="ATBD2600009FE" tvg-name="More Than Sports TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2600009FE_20250107T022144SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",More Than Sports TV
 https://jmp2.uk/stvp-ATBD2600009FE
 #EXTINF:-1 tvg-id="CHBD2600011YG" tvg-name="More Than Sports TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBD2600011YG_20250107T025534SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",More Than Sports TV
 https://jmp2.uk/stvp-CHBD2600011YG
+#EXTINF:-1 tvg-id="DEBD26000034M" tvg-name="More Than Sports TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD26000034M_20250107T024343SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",More Than Sports TV
+https://jmp2.uk/stvp-DEBD26000034M
 #EXTINF:-1 tvg-id="MoreThanSportsTV.de@SD" tvg-name="More Than Sports TV" tvg-logo="https://i.imgur.com/SLrjImc.png" tvg-country="Germany" tvg-language="deu" group-title="综合体育",More Than Sports TV
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 tvg-id="SportsFirstTV.us@SD" tvg-name="Sports First TV" tvg-logo="https://i.imgur.com/Vxnwrjm.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",Sports First TV
@@ -971,12 +971,16 @@ https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 https://jmp2.uk/stvp-GB380000473
 #EXTINF:-1 tvg-id="IT1000002TG" tvg-name="Sportitalia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT1000002TG_20260707T053001SQUARE.png" tvg-country="USA" tvg-language="eng" group-title="综合体育",Sportitalia
 https://jmp2.uk/stvp-IT1000002TG
-#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-country="Italy" tvg-language="ita" group-title="综合体育",Sportitalia
-https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-country="Italy" tvg-language="ita" group-title="综合体育",Sportitalia
-https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Sportitalia.it@SD" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/0CJGGgd.png" tvg-country="Italy" tvg-language="ita" group-title="综合体育",Sportitalia
 https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-country="Italy" tvg-language="ita" group-title="综合体育",Sportitalia
+https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-country="Italy" tvg-language="ita" group-title="综合体育",Sportitalia
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="Sportitalia24.it@SD" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/RSwnoLn.png" tvg-country="Italy" tvg-language="ita" group-title="综合体育",Sportitalia
+https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:silive24.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SportitaliaMotori.it@SD" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-country="Italy" tvg-language="ita" group-title="综合体育",Sportitalia
+https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SportTV.by@SD" tvg-name="Sport TV" tvg-logo="https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png" group-title="综合体育",Sport TV
 http://media1.skifnet.by/sporttv/index.m3u8
 #EXTINF:-1 tvg-id="SportTV6.pt@SD" tvg-name="Sport TV 6" tvg-logo="https://i.imgur.com/qmlQkyI.png" tvg-country="Portugal" tvg-language="por" group-title="综合体育",Sport TV 6
@@ -1005,6 +1009,8 @@ http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vhWLdkJ_3C0RZgs4W19uhl8S3
 http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqR25sVNOuyj97sUY8aJBFf4
 #EXTINF:-1 tvg-id="ArenaSportPremiumM3.mk@SD" tvg-name="Arena Sport Premium 3" tvg-logo="https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m3.png" group-title="综合体育",Arena Sport Premium 3
 http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqSVr5S9_a_TNo_sg7gE1yvH
+#EXTINF:-1 tvg-id="TV2Sport.dk@SD" tvg-name="TV 2 Sport" tvg-logo="https://i.imgur.com/76Zzs5R.png" tvg-country="Denmark" tvg-language="dan" group-title="综合体育",TV 2 Sport
+http://57.128.184.116/stream/2586/index.m3u8
 #EXTINF:-1 tvg-id="MNetSport.mk@SD" tvg-name="M-Net Sport" tvg-logo="https://i.imgur.com/7k8ar1Z.png" group-title="综合体育",M-Net Sport
 http://ares.mnet.mk/hls/mnet-sport.m3u8
 #EXTINF:-1 tvg-id="博斯運動 1" tvg-name="博斯運動 1" tvg-country="Taiwan, China" group-title="综合体育",博斯運動 1
